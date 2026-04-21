@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prizes | Kaia Bug Bounty</title>
+<link rel="stylesheet" href="1de98341b7e33ab1.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: 'Noto Sans', sans-serif; color: #050505; background: #fff; }
+a { text-decoration: none; color: inherit; }
+
+.nav-link { color: #050505; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 6px; transition: background 0.2s; white-space: nowrap; }
+.nav-link:hover { background: rgba(5,5,5,0.06); }
+.nav-link.active { border-bottom: 2px solid #050505; }
+
+.footer-link { color: rgba(255,255,255,0.7); font-size: 14px; font-weight: 500; transition: color 0.2s; }
+.footer-link:hover { color: #fff; }
+
+.page-content { max-width: 1560px; margin: 0 auto; padding: 0 24px 80px; }
+.page-section { margin-bottom: 56px; }
+.page-section h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; color: #050505; }
+
+.scope-table { width: 100%; border: 1px solid rgba(5,5,5,0.1); border-radius: 8px; border-collapse: collapse; overflow: hidden; }
+.scope-table th { background: #f2f2f2; color: #6b6b6b; font-size: 12px; font-weight: 600; text-align: left; padding: 14px 20px; border-bottom: 1px solid rgba(5,5,5,0.1); }
+.scope-table td { padding: 14px 20px; font-size: 14px; border-bottom: 1px solid rgba(5,5,5,0.06); }
+.scope-table tr:last-child td { border-bottom: none; }
+
+.page-hero { background: linear-gradient(135deg, #0d0620 0%, #1a0a3d 100%); padding: 64px 0 56px; }
+.page-hero-inner { max-width: 1560px; margin: 0 auto; padding: 0 24px; }
+.page-hero-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #b291ff; margin-bottom: 12px; }
+.page-hero h1 { color: #fff; font-size: clamp(28px, 4vw, 48px); font-weight: 800; margin: 0 0 16px; line-height: 1.15; }
+.page-hero p { color: rgba(255,255,255,0.65); font-size: 16px; line-height: 1.65; max-width: 680px; }
+
+/* Reward tier cards */
+.tiers-row { display: flex; gap: 20px; flex-wrap: wrap; }
+.reward-tier { border-radius: 16px; padding: 32px; flex: 1; min-width: 220px; }
+.reward-tier .tier-label { font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 6px; }
+.reward-tier .tier-amount { font-size: 36px; font-weight: 800; margin: 8px 0 16px; line-height: 1; }
+.reward-tier .tier-desc { font-size: 13px; line-height: 1.65; }
+.reward-tier .tier-examples { margin-top: 12px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.reward-tier .tier-example-list { font-size: 13px; line-height: 1.6; list-style: none; padding: 0; margin: 0; }
+.reward-tier .tier-example-list li { padding: 3px 0; }
+.reward-tier .tier-example-list li::before { content: "→ "; font-weight: 700; }
+
+.tier-critical { background: linear-gradient(135deg, #2a0030, #3d0048); color: #fff; }
+.tier-critical .tier-label { color: #e48aef; }
+.tier-critical .tier-amount { color: #f0b3f8; }
+.tier-critical .tier-desc { color: rgba(255,255,255,0.75); }
+.tier-critical .tier-examples { color: rgba(255,255,255,0.4); }
+.tier-critical .tier-example-list { color: rgba(255,255,255,0.7); }
+.tier-critical .tier-example-list li::before { color: #e48aef; }
+
+.tier-high { background: linear-gradient(135deg, #2b1800, #3d2200); color: #fff; }
+.tier-high .tier-label { color: #f5b85a; }
+.tier-high .tier-amount { color: #f5c97a; }
+.tier-high .tier-desc { color: rgba(255,255,255,0.75); }
+.tier-high .tier-examples { color: rgba(255,255,255,0.4); }
+.tier-high .tier-example-list { color: rgba(255,255,255,0.7); }
+.tier-high .tier-example-list li::before { color: #f5b85a; }
+
+.tier-medium { background: linear-gradient(135deg, #2a2600, #3a3400); color: #fff; }
+.tier-medium .tier-label { color: #f0e060; }
+.tier-medium .tier-amount { color: #f5e878; }
+.tier-medium .tier-desc { color: rgba(255,255,255,0.75); }
+.tier-medium .tier-examples { color: rgba(255,255,255,0.4); }
+.tier-medium .tier-example-list { color: rgba(255,255,255,0.7); }
+.tier-medium .tier-example-list li::before { color: #f0e060; }
+
+.tier-low { background: linear-gradient(135deg, #001830, #002244); color: #fff; }
+.tier-low .tier-label { color: #6ab4f5; }
+.tier-low .tier-amount { color: #8ac6f8; }
+.tier-low .tier-desc { color: rgba(255,255,255,0.75); }
+.tier-low .tier-examples { color: rgba(255,255,255,0.4); }
+.tier-low .tier-example-list { color: rgba(255,255,255,0.7); }
+.tier-low .tier-example-list li::before { color: #6ab4f5; }
+
+.severity-badge { display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.badge-critical { background: rgba(175,36,186,0.12); color: #af24ba; }
+.badge-high { background: rgba(237,145,8,0.12); color: #ed9108; }
+.badge-medium { background: rgba(230,200,0,0.15); color: #8a7800; }
+.badge-low { background: rgba(0,119,225,0.12); color: #0077e1; }
+.badge-info { background: rgba(5,5,5,0.07); color: #6b6b6b; }
+
+/* Hall of Fame */
+.hof-grid { display: flex; gap: 24px; flex-wrap: wrap; }
+.hof-card { background: #fff; border: 1px solid rgba(5,5,5,0.1); border-radius: 16px; padding: 28px; flex: 1; min-width: 220px; text-align: center; }
+.hof-avatar { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; margin: 0 auto 16px; }
+.hof-name { font-size: 16px; font-weight: 700; color: #050505; margin-bottom: 4px; }
+.hof-earned { font-size: 22px; font-weight: 800; color: #008f4b; margin-bottom: 6px; }
+.hof-reports { font-size: 13px; color: #6b6b6b; }
+
+/* Payment process */
+.process-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.process-item { background: #fafafa; border: 1px solid rgba(5,5,5,0.08); border-radius: 10px; padding: 18px 22px; display: flex; gap: 16px; align-items: flex-start; }
+.process-icon { font-size: 22px; flex-shrink: 0; }
+.process-content .process-title { font-size: 14px; font-weight: 700; color: #050505; margin-bottom: 4px; }
+.process-content .process-detail { font-size: 13px; line-height: 1.6; color: #6b6b6b; }
+
+/* Bonus cards */
+.bonus-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.bonus-card { background: linear-gradient(135deg, #f8f7ff, #f0ebff); border: 1px solid rgba(51,16,131,0.15); border-radius: 12px; padding: 24px; }
+.bonus-card .bonus-multiplier { font-size: 28px; font-weight: 800; color: #331083; margin-bottom: 6px; }
+.bonus-card .bonus-title { font-size: 15px; font-weight: 700; color: #050505; margin-bottom: 8px; }
+.bonus-card .bonus-desc { font-size: 13px; line-height: 1.6; color: #6b6b6b; }
+
+@keyframes pulse1 { 0% { opacity: 0; } 33% { opacity: 0.4; } 66% { opacity: 0.4; } 100% { opacity: 0; } }
+@keyframes pulse2 { 0% { opacity: 0; } 33% { opacity: 0; } 66% { opacity: 0.2; } 100% { opacity: 0; } }
+
+@media (max-width: 768px) { .main-nav { display: none; } .page-content { padding: 0 16px 60px; } .tiers-row { flex-direction: column; } .hof-grid { flex-direction: column; } .bonus-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header style="position: sticky; top: 0; z-index: 100; margin-bottom: 0; padding: 12px 0;">
+  <div style="max-width: 1560px; margin: 0 auto; padding: 0 24px;">
+    <div style="align-items: center; backdrop-filter: blur(24px); background: rgba(255,255,255,0.7); border: 1px solid #f2f2f2; border-radius: 8px; display: flex; height: 74px; justify-content: space-between; padding: 16px 24px;">
+      <div style="align-items: center; display: flex; gap: 40px;">
+        <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 2 16 2Z" fill="#331083"/>
+            <path d="M16 12C16 12 12 16 12 20C12 22.2 13.8 24 16 24C18.2 24 20 22.2 20 20C20 16 16 12 16 12Z" fill="#b291ff"/>
+          </svg>
+          <span class="typography HP-Subtitle-02-d defaultFamily montserrat" style="color: #050505; font-weight: 700;">Kaia Bug Bounty</span>
+        </a>
+        <nav style="display: flex; gap: 8px; flex-wrap: wrap;" class="main-nav">
+          <a href="index.html" class="nav-link">Overview</a>
+          <a href="mainnet.html" class="nav-link">Mainnet</a>
+          <a href="testnet.html" class="nav-link">Testnet</a>
+          <a href="smart-contracts.html" class="nav-link">Smart Contracts</a>
+          <a href="prizes.html" class="nav-link active">Prizes</a>
+          <a href="documentation.html" class="nav-link">Documentation</a>
+        </nav>
+      </div>
+      <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer">
+        <button style="background: #050505; color: #fff; border: none; border-radius: 8px; height: 44px; padding: 0 24px; cursor: pointer; font-size: 15px; font-weight: 600; font-family: inherit;">Submit Report</button>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <p class="page-hero-eyebrow">Bug Bounty Program</p>
+    <h1>Prizes &amp; Rewards</h1>
+    <p>Earn up to $50,000 for critical vulnerabilities. Transparent reward tiers, fast payouts, and bonuses for exceptional reports.</p>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="page-content" style="padding-top: 56px;">
+
+  <!-- Reward Structure -->
+  <section class="page-section">
+    <h2>Reward Structure</h2>
+    <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 28px;">Rewards are determined by the HackenProof triage team based on CVSS v3.1 severity scoring and real-world impact assessment. The tiers below represent maximum payouts — final amounts depend on the quality, completeness, and impact of each submission.</p>
+    <div class="tiers-row">
+      <div class="reward-tier tier-critical">
+        <div class="tier-label">Critical</div>
+        <div class="tier-amount">$50,000</div>
+        <div class="tier-desc">Protocol-level vulnerabilities that could compromise the entire Kaia network, enable unauthorized fund theft, or break consensus integrity. These are the most impactful bugs in the program.</div>
+        <div class="tier-examples">Examples</div>
+        <ul class="tier-example-list">
+          <li>Double-spend attacks</li>
+          <li>Consensus manipulation</li>
+          <li>System contract takeover</li>
+        </ul>
+      </div>
+      <div class="reward-tier tier-high">
+        <div class="tier-label">High</div>
+        <div class="tier-amount">$10,000</div>
+        <div class="tier-desc">Significant vulnerabilities that could affect multiple users or system components. May require specific conditions but could cause substantial damage to the network or its participants.</div>
+        <div class="tier-examples">Examples</div>
+        <ul class="tier-example-list">
+          <li>Network partition attacks</li>
+          <li>RPC unauthorized access</li>
+          <li>Smart contract logic flaws</li>
+        </ul>
+      </div>
+      <div class="reward-tier tier-medium">
+        <div class="tier-label">Medium</div>
+        <div class="tier-amount">$5,000</div>
+        <div class="tier-desc">Vulnerabilities with limited impact affecting specific features or requiring significant user interaction to exploit. Typically affects a subset of users or requires specific configurations.</div>
+        <div class="tier-examples">Examples</div>
+        <ul class="tier-example-list">
+          <li>Transaction fee bypass</li>
+          <li>Minor contract logic errors</li>
+          <li>Information disclosure</li>
+        </ul>
+      </div>
+      <div class="reward-tier tier-low">
+        <div class="tier-label">Low</div>
+        <div class="tier-amount">$1,000</div>
+        <div class="tier-desc">Low-impact issues with minimal security implications. These findings are still valued and can improve the overall security posture of the Kaia ecosystem when fixed.</div>
+        <div class="tier-examples">Examples</div>
+        <ul class="tier-example-list">
+          <li>Minor config exposures</li>
+          <li>Non-sensitive data leakage</li>
+          <li>Informational issues</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CVSS Scoring -->
+  <section class="page-section">
+    <h2>CVSS Scoring</h2>
+    <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 20px;">The Kaia Bug Bounty program uses CVSS v3.1 to objectively determine severity levels. CVSS (Common Vulnerability Scoring System) evaluates vulnerabilities based on Base Score metrics including Attack Vector, Attack Complexity, Privileges Required, User Interaction, Scope, Confidentiality Impact, Integrity Impact, and Availability Impact. Temporal and environmental scores may be considered in exceptional cases.</p>
+    <table class="scope-table" style="margin-bottom: 16px;">
+      <thead>
+        <tr>
+          <th>CVSS Score</th>
+          <th>Severity</th>
+          <th>Reward Range</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight: 600;">9.0 – 10.0</td>
+          <td><span class="severity-badge badge-critical">Critical</span></td>
+          <td style="font-weight: 700; color: #af24ba;">$10,000 – $50,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight: 600;">7.0 – 8.9</td>
+          <td><span class="severity-badge badge-high">High</span></td>
+          <td style="font-weight: 700; color: #ed9108;">$5,000 – $10,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight: 600;">4.0 – 6.9</td>
+          <td><span class="severity-badge badge-medium">Medium</span></td>
+          <td style="font-weight: 700; color: #8a7800;">$1,000 – $5,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight: 600;">0.1 – 3.9</td>
+          <td><span class="severity-badge badge-low">Low</span></td>
+          <td style="font-weight: 700; color: #0077e1;">$100 – $1,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight: 600;">0.0</td>
+          <td><span class="severity-badge badge-info">Informational</span></td>
+          <td style="color: #6b6b6b;">No reward</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size: 13px; color: #6b6b6b; font-style: italic; line-height: 1.6;">Note: The HackenProof triage team makes the final determination on severity. CVSS scores provided by reporters are considered but not binding. Exceptional reports demonstrating high real-world impact may receive rewards above the standard range at the triage team's discretion.</p>
+  </section>
+
+  <!-- Payment Process -->
+  <section class="page-section">
+    <h2>Payment Process</h2>
+    <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 20px;">Rewards are processed through the HackenProof platform. Please ensure your account is fully verified before submitting reports to avoid payment delays.</p>
+    <ul class="process-list">
+      <li class="process-item">
+        <span class="process-icon">🪪</span>
+        <div class="process-content">
+          <div class="process-title">KYC Required</div>
+          <div class="process-detail">All reward recipients must complete KYC (Know Your Customer) verification before receiving payment. This is a regulatory requirement that cannot be waived. Begin your KYC process early on HackenProof.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">💵</span>
+        <div class="process-content">
+          <div class="process-title">Payment Currency</div>
+          <div class="process-detail">Rewards are paid in USDT or USDC (stablecoin) on the reporter's preferred network. Cryptocurrency payments only — no fiat transfers. Network fees are covered by the program for standard networks.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">🔍</span>
+        <div class="process-content">
+          <div class="process-title">Resolution Window</div>
+          <div class="process-detail">The Kaia team has 30 days from report submission to investigate and confirm the vulnerability. Complex protocol-level issues may take longer due to required coordination with Council Nodes.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">⏱</span>
+        <div class="process-content">
+          <div class="process-title">Payment Timeline</div>
+          <div class="process-detail">Payment is issued within 14 days of the vulnerability fix being deployed to mainnet. You will be notified via HackenProof when payment is initiated.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">📊</span>
+        <div class="process-content">
+          <div class="process-title">Minimum Threshold</div>
+          <div class="process-detail">Reports must score at least Low severity (CVSS 0.1+) to receive a monetary reward. Informational findings are acknowledged but do not qualify for payment.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">📋</span>
+        <div class="process-content">
+          <div class="process-title">Tax Responsibility</div>
+          <div class="process-detail">Recipients are solely responsible for any applicable tax obligations in their jurisdiction. The program does not withhold taxes or provide tax documentation.</div>
+        </div>
+      </li>
+      <li class="process-item">
+        <span class="process-icon">🏆</span>
+        <div class="process-content">
+          <div class="process-title">Duplicate Reports</div>
+          <div class="process-detail">Only the first unique reporter of a vulnerability receives a reward. Simultaneous submissions are resolved in favor of the earliest timestamp on HackenProof.</div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Hall of Fame -->
+  <section class="page-section">
+    <h2>Hall of Fame</h2>
+    <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 24px;">Recognizing our top security researchers who have made significant contributions to Kaia's security. Their dedication and expertise have made the Kaia ecosystem safer for millions of users.</p>
+    <div class="hof-grid">
+      <div class="hof-card">
+        <div class="hof-avatar" style="background: linear-gradient(135deg, #2a0030, #6b0080); color: #f0b3f8;">0x</div>
+        <div class="hof-name">0xDarkStar</div>
+        <div class="hof-earned">$18,500</div>
+        <div class="hof-reports">7 valid reports · Critical finder</div>
+        <div style="display: flex; justify-content: center; gap: 6px; margin-top: 12px;">
+          <span class="severity-badge badge-critical">2 Critical</span>
+          <span class="severity-badge badge-high">3 High</span>
+        </div>
+      </div>
+      <div class="hof-card">
+        <div class="hof-avatar" style="background: linear-gradient(135deg, #001830, #003a6b); color: #8ac6f8;">CW</div>
+        <div class="hof-name">ChainWarden</div>
+        <div class="hof-earned">$12,200</div>
+        <div class="hof-reports">5 valid reports · Protocol specialist</div>
+        <div style="display: flex; justify-content: center; gap: 6px; margin-top: 12px;">
+          <span class="severity-badge badge-critical">1 Critical</span>
+          <span class="severity-badge badge-high">2 High</span>
+        </div>
+      </div>
+      <div class="hof-card">
+        <div class="hof-avatar" style="background: linear-gradient(135deg, #002a00, #005200); color: #80d97e;">SH</div>
+        <div class="hof-name">SolidityHunter</div>
+        <div class="hof-earned">$8,900</div>
+        <div class="hof-reports">4 valid reports · Smart contract expert</div>
+        <div style="display: flex; justify-content: center; gap: 6px; margin-top: 12px;">
+          <span class="severity-badge badge-high">2 High</span>
+          <span class="severity-badge badge-medium">2 Medium</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size: 13px; color: #6b6b6b; margin-top: 16px; font-style: italic;">Want to see your name here? <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer" style="color: #331083; font-weight: 600;">Submit your first report →</a></p>
+  </section>
+
+  <!-- Bonus Rewards -->
+  <section class="page-section">
+    <h2>Bonus Rewards</h2>
+    <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 24px;">Outstanding researchers can earn additional rewards beyond the standard tiers. These bonuses recognize exceptional quality, timing, and consistency in security research contributions.</p>
+    <div class="bonus-grid">
+      <div class="bonus-card">
+        <div class="bonus-multiplier">1.5×</div>
+        <div class="bonus-title">Quality Multiplier</div>
+        <div class="bonus-desc">Exceptionally well-documented reports with complete PoC, clear impact assessment, and a proposed fix may receive a 1.5× reward multiplier at the triage team's discretion.</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-multiplier">+$2,000</div>
+        <div class="bonus-title">First Blood Bonus</div>
+        <div class="bonus-desc">The first valid Critical severity report submitted in any calendar month receives an additional $2,000 bonus on top of the standard reward.</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-multiplier">+20%</div>
+        <div class="bonus-title">Patch Bonus</div>
+        <div class="bonus-desc">Reports that include a working patch or mitigation suggestion alongside the PoC may receive an additional 10–20% bonus on the final reward amount.</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-multiplier">+10%</div>
+        <div class="bonus-title">Loyalty Bonus</div>
+        <div class="bonus-desc">Researchers who submit 3 or more valid reports in a 90-day period receive a 10% loyalty bonus on all subsequent rewards within that same period.</div>
+      </div>
+    </div>
+    <div style="margin-top: 32px; background: linear-gradient(135deg, #0d0620, #1a0a3d); border-radius: 16px; padding: 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+      <div>
+        <div style="font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 8px;">Ready to start hunting?</div>
+        <div style="font-size: 14px; color: rgba(255,255,255,0.6); max-width: 480px; line-height: 1.6;">Join 86+ active researchers securing the Kaia ecosystem. Set up your environment, read the documentation, and start finding bugs that matter.</div>
+      </div>
+      <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #b291ff; color: #050505; border-radius: 10px; padding: 16px 32px; font-size: 15px; font-weight: 800; white-space: nowrap; flex-shrink: 0;">Submit Report on HackenProof →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background: #050505; color: #fff; padding: 80px 0 0;">
+  <div style="max-width: 1560px; margin: 0 auto; padding: 0 24px;">
+    <div style="display: flex; gap: 48px; flex-wrap: wrap; padding-bottom: 64px; border-bottom: 1px solid rgba(255,255,255,0.12);">
+      <div style="min-width: 220px; flex: 1;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 2 16 2Z" fill="#b291ff"/>
+            <path d="M16 12C16 12 12 16 12 20C12 22.2 13.8 24 16 24C18.2 24 20 22.2 20 20C20 16 16 12 16 12Z" fill="#d1c9ff"/>
+          </svg>
+          <span style="color: #fff; font-weight: 700; font-size: 18px;">Kaia Bug Bounty</span>
+        </div>
+        <p class="typography HP-Body-02-d defaultFamily" style="color: rgba(255,255,255,0.6); line-height: 1.6;">Secure the Kaia blockchain ecosystem. Report vulnerabilities, earn rewards, make blockchain safer for everyone.</p>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">PROGRAM</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="index.html" class="footer-link">Overview</a>
+          <a href="mainnet.html" class="footer-link">Mainnet</a>
+          <a href="testnet.html" class="footer-link">Testnet</a>
+        </div>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">RESOURCES</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="documentation.html" class="footer-link">Documentation</a>
+          <a href="smart-contracts.html" class="footer-link">Smart Contracts</a>
+          <a href="https://github.com/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        </div>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">COMMUNITY</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="https://discord.gg/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Discord</a>
+          <a href="https://twitter.com/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Twitter / X</a>
+          <a href="https://t.me/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a>
+        </div>
+      </div>
+      <div style="min-width: 240px; flex: 1;">
+        <p class="typography HP-Subtitle-03-d defaultFamily" style="color: #fff; margin-bottom: 12px; font-weight: 600;">Stay Updated</p>
+        <p class="typography HP-Body-02-d defaultFamily" style="color: rgba(255,255,255,0.6); margin-bottom: 16px;">Get notified about program updates and new bounty opportunities.</p>
+        <form style="display: flex; gap: 8px; flex-wrap: wrap;" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; height: 44px; padding: 0 16px; font-size: 14px; outline: none;">
+          <button type="submit" style="background: #331083; color: #fff; border: none; border-radius: 8px; height: 44px; padding: 0 20px; cursor: pointer; font-weight: 600; white-space: nowrap;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 24px 0;">
+      <p class="typography HP-Caption-02-d defaultFamily" style="color: rgba(255,255,255,0.4);">© 2026 Kaia Bug Bounty · Powered by HackenProof</p>
+      <div style="display: flex; gap: 24px;">
+        <a href="#" class="footer-link" style="font-size: 12px;">Privacy Policy</a>
+        <a href="#" class="footer-link" style="font-size: 12px;">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
