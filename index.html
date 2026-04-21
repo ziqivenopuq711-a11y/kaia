@@ -1,725 +1,451 @@
-<!DOCTYPE html><html data-capo="" data-scrapbook-source="https://hackenproof.com/programs/kaia-protocol" data-scrapbook-create="20260421121953805"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-<title>Kaia Protocol: Program Info | HackenProof</title>
-<meta property="og:image" content="https://hackenproof.com/__og-image__/image/programs/kaia-protocol/og.png">
-<meta property="og:image:type" content="image/png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hackenproof.com/__og-image__/image/programs/kaia-protocol/og.png">
-<meta name="twitter:image:src" content="https://hackenproof.com/__og-image__/image/programs/kaia-protocol/og.png">
-<meta property="og:image:width" content="1200">
-<meta name="twitter:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:image:height" content="600">
-<style>:root { --HP-violet-01: #d1c9ff; --HP-violet-02: #b291ff; --HP-violet-03: #331083; --HP-blue-01: #c2e0ff; --HP-blue-02: #80c6ff; --HP-turquoise-01: #c7fff2; --HP-turquoise-02: #a8fbff; --HP-black: #050505; --HP-white: #fff; --HP-grey-08: #191919; --HP-grey-07: #2d2d2d; --HP-grey-06: #3c3c3c; --HP-grey-05: #6b6b6b; --HP-grey-04: #c2c2c2; --HP-grey-03: #ccc; --HP-grey-02: #d8d8d8; --HP-grey-01: #f2f2f2; --HP-button-hover-gray: rgba(5,5,5,.08); --HP-button-click-gray: rgba(5,5,5,.16); --success: #008f4b; --warning: #ed9108; --critical: #af24ba; --error: #d83f48; --info: #0077e1; }</style>
-<style>a, abbr, acronym, address, applet, article, aside, audio, b, big, blockquote, body, canvas, caption, center, cite, code, dd, del, details, dfn, div, dl, dt, em, embed, fieldset, figcaption, figure, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, html, i, iframe, img, ins, kbd, label, legend, li, mark, menu, nav, object, ol, output, p, pre, q, ruby, s, samp, section, small, span, strike, strong, sub, summary, sup, table, tbody, td, tfoot, th, thead, time, tr, tt, u, ul, var, video { border: 0px; font: inherit; margin: 0px; padding: 0px; vertical-align: baseline; }
-article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; }
-body { line-height: 1; }
-ol, ul { list-style: none; }
-table { border-collapse: collapse; border-spacing: 0px; }
-* { box-sizing: border-box; }
-span { display: block; }
-a { text-decoration: none; }
-input:focus { border: medium; outline: none; }
-body { overflow-x: hidden; }</style>
-<style></style>
-<style>@keyframes fade-in {
-  0% { opacity: 0; }
-  100% { opacity: 1; }
-}
-@keyframes fade-out {
-  0% { opacity: 1; }
-  100% { opacity: 0; }
-}</style>
-<style>.markdown-body { color-scheme: light; background-color: rgb(255, 255, 255); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji; font-size: 16px; line-height: 1.5; margin: 0px; overflow-wrap: break-word; }
-.markdown-body ::-webkit-input-placeholder { color: inherit; opacity: 0.54; }
-.markdown-body ::-webkit-file-upload-button { appearance: button; font: inherit; }
-.markdown-body ::placeholder { color: rgb(89, 99, 110); opacity: 1; }
-.markdown-body ::placeholder { color: rgb(89, 99, 110); opacity: 1; }
-.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5, .markdown-body h6 { font-weight: 600; line-height: 1.25; margin-bottom: 1rem; margin-top: 1.5rem; }
-.markdown-body h2 { border-bottom: 1px solid rgba(209, 217, 224, 0.7); font-size: 1.5em; font-weight: 600; padding-bottom: 0.3em; }
-.markdown-body p { margin-bottom: 10px; margin-top: 0px; }
-.markdown-body ol, .markdown-body ul { margin-bottom: 0px; margin-top: 0px; padding-left: 2em; }
-.markdown-body::after, .markdown-body::before { content: ""; display: table; }
-.markdown-body::after { clear: both; }
-.markdown-body > :first-child { margin-top: 0px !important; }
-.markdown-body > :last-child { margin-bottom: 0px !important; }
-.markdown-body blockquote, .markdown-body details, .markdown-body dl, .markdown-body ol, .markdown-body p, .markdown-body pre, .markdown-body table, .markdown-body ul { margin-bottom: 1rem; margin-top: 0px; }
-.markdown-body li + li { margin-top: 0.25em; }
-.markdown-body ::-webkit-calendar-picker-indicator { filter: invert(50%); }</style>
-<style>@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 200; font-display: block; unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 200; font-display: block; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 200; font-display: block; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 200; font-display: block; unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 200; font-display: block; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 500; font-display: block; unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 500; font-display: block; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 500; font-display: block; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 500; font-display: block; unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: Montserrat; src: url("") format("woff2"); font-style: normal; font-weight: 500; font-display: block; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+900-97F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+1F00-1FFF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 400; font-stretch: 100%; font-display: block; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+900-97F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+1F00-1FFF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: Noto Sans; src: url("") format("woff2"); font-style: normal; font-weight: 600; font-stretch: 100%; font-display: block; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }</style>
-<style>@font-face { font-family: swiper-icons; src: url(""); font-style: normal; font-weight: 400; }
-:root { --swiper-theme-color: #007aff; }
-:host { display: block; margin-left: auto; margin-right: auto; position: relative; z-index: 1; }
-@keyframes swiper-preloader-spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(1turn); }
-}</style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style>:root { --swiper-navigation-size: 44px; }</style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style></style>
-<style>.typography { color: var(--HP-black); }
-.defaultFamily { font-family: Noto Sans; font-weight: 600; }
-.montserrat { font-family: Montserrat; font-weight: 500; }
-.HP-Headline-03-d { font-size: 48px; line-height: 62px; }
-@media screen and (max-width: 1430px) {
-  .HP-Headline-03-d { font-size: 30px; line-height: 32px; }
-}
-.HP-Subtitle-01-d { font-size: 24px; line-height: 26.4px; }
-@media screen and (max-width: 1430px) {
-  .HP-Subtitle-01-d { font-size: 20px; line-height: 24px; }
-}
-.HP-Subtitle-02-d { font-size: 20px; line-height: 26px; }
-@media screen and (max-width: 1430px) {
-  .HP-Subtitle-02-d { font-size: 18px; line-height: 24px; }
-}
-.HP-Subtitle-03-d { font-size: 18px; line-height: 23.4px; }
-@media screen and (max-width: 1430px) {
-  .HP-Subtitle-03-d { font-size: 16px; line-height: 24px; }
-}
-.HP-Body-01-d { font-size: 16px; line-height: 24px; }
-@media screen and (max-width: 1430px) {
-  .HP-Body-01-d { font-size: 15px; line-height: 22.5px; }
-}
-.HP-Body-02-d { font-size: 16px; font-weight: 400; line-height: 24px; }
-@media screen and (max-width: 1430px) {
-  .HP-Body-02-d { font-size: 15px; line-height: 22.5px; }
-}
-.HP-Body-03-d { font-size: 14px; line-height: 21px; }
-@media screen and (max-width: 1430px) {
-  .HP-Body-03-d { font-size: 15px; line-height: 22.5px; }
-}
-.HP-Button-01-d { font-size: 18px; line-height: 27px; }
-@media screen and (max-width: 1430px) {
-  .HP-Button-01-d { font-size: 16px; line-height: 24px; }
-}
-.HP-Button-02-d { font-size: 14px; line-height: 14px; }
-@media screen and (max-width: 1430px) {
-  .HP-Button-02-d { font-size: 13px; }
-}
-.HP-Caption-02-d { font-size: 12px; font-weight: 400; line-height: 18px; }
-@media screen and (max-width: 1430px) {
-  .HP-Caption-02-d { font-size: 11px; line-height: 16.5px; }
-}
-.HP-Overline-01-d { font-size: 10px; letter-spacing: 0.8px; line-height: 15px; text-transform: uppercase; }
-@media screen and (max-width: 1430px) {
-  .HP-Overline-01-d { font-size: 9px; letter-spacing: 0.72px; line-height: 13.5px; }
-}
-.HP-Overline-02-d { font-size: 8px; font-weight: 600; letter-spacing: 0.64px; line-height: 12px; text-transform: uppercase; }
-@media screen and (max-width: 1430px) {
-  .HP-Overline-02-d { font-size: 7px; letter-spacing: 0.56px; line-height: 10.5px; }
-}</style>
-<style>._wrapper_1w5c9_1 { align-items: center; border-radius: 0px 0px 8px 8px; display: inline-flex; gap: 8px; justify-content: center; min-width: 416px; padding: 8px 60px; position: relative; }
-._wrapper_1w5c9_1 ._text_1w5c9_11 { color: var(--HP-white); }
-._wrapper_1w5c9_1 ._crossIcon_1w5c9_26 { cursor: pointer; position: absolute; right: 9px; top: 7px; }</style>
-<style>._notificationsWrapper_x8fsb_1 { display: flex; justify-content: center; left: 0px; opacity: 0; position: fixed; top: 0px; transform: translateY(-100%); transition: opacity 0.2s, transform 0.2s; width: 100%; z-index: 9999; }</style>
-<style></style>
-<style>._leftIcon_1lykk_1, ._rightIcon_1lykk_2 { align-items: center; display: flex; position: relative; transition: transform 0.2s ease-in-out, opacity 0.2s ease-in-out; will-change: transform, opacity; }
-._leftIcon_1lykk_1:empty, ._rightIcon_1lykk_2:empty { display: none; }
-._text_1lykk_14 { text-wrap: nowrap; }
-._button_1lykk_18 { align-items: center; background: transparent; border: medium; cursor: pointer; display: flex; flex-shrink: 0; gap: 8px; justify-content: center; overflow: hidden; transform: translateZ(0px); transition: background 0.2s, color 0.2s; width: fit-content; will-change: transform; }
-._button_1lykk_18:disabled { cursor: default; opacity: 0.7; pointer-events: none; }
-._small_1lykk_39 { border-radius: 16px; height: 32px; padding: 0px 16px; }
-@media screen and (max-width: 1030px) {
-  ._small_1lykk_39 { height: 32px; }
-}
-._big_1lykk_50 { border-radius: 8px; height: 56px; padding: 0px 24px; transition: background 0.2s, color 0.2s, box-shadow 0.2s; }
-._regular_1lykk_57 { border: medium; }
-._regular_1lykk_57:hover { background: var(--HP-button-hover-gray); }
-._regular_1lykk_57._active_1lykk_66, ._regular_1lykk_57:active { background: var(--HP-button-click-gray); }
-._whiteText_1lykk_73 ._leftIcon_1lykk_1 img, ._whiteText_1lykk_73 ._rightIcon_1lykk_2 img { filter: invert(1); }
-._fullwidth_1lykk_115 { width: 100%; }
-._black_1lykk_119 { background: var(--HP-black); }
-._black_1lykk_119 ._leftIcon_1lykk_1 img, ._black_1lykk_119 ._rightIcon_1lykk_2 img { filter: invert(1); }
-._big_1lykk_50:hover { box-shadow: rgba(5, 5, 5, 0.24) 0px 4px 8px; }
-._big_1lykk_50:hover ._rightIcon_1lykk_2 { transform: translate(8px); }
-._big_1lykk_50:hover._black_1lykk_119 { background: var(--HP-grey-08); }
-._big_1lykk_50:active ._rightIcon_1lykk_2 { opacity: 0; transform: translate(100px); }
-._big_1lykk_50:active._black_1lykk_119 { background: var(--HP-grey-07); }
-._big_1lykk_50:disabled { background: rgba(255, 255, 255, 0.24); border: 2px solid rgba(5, 5, 5, 0.08); opacity: 1; }
-._big_1lykk_50:disabled ._text_1lykk_14 { color: rgba(5, 5, 5, 0.16); }
-._big_1lykk_50:disabled ._leftIcon_1lykk_1 img, ._big_1lykk_50:disabled ._rightIcon_1lykk_2 img { filter: invert(0); }</style>
-<style>._wrapper_124yh_1 { position: relative; }
-._wrapper_124yh_1 ._toggleElement_124yh_4 { width: 100%; }</style>
-<style></style>
-<style>._wrapper_12xha_1 { height: 74px; margin-bottom: 64px; position: relative; z-index: 100; }
-._wrapper_12xha_1 ._newPageButton_12xha_7 { padding-right: 24px; position: relative; }
-._wrapper_12xha_1 ._newPageButton_12xha_7 ._newTag_12xha_11 { position: absolute; right: 7px; top: 1px; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_12xha_1 { margin-bottom: 48px; }
-}
-@media screen and (max-width: 1270px) {
-  ._wrapper_12xha_1 { height: 58px; }
-}
-._wrapper_12xha_1 ._headerPad_12xha_29 { align-items: flex-start; backdrop-filter: blur(24px); background: rgba(255, 255, 255, 0.7); border: 1px solid var(--HP-grey-01); border-radius: 8px; display: flex; height: 74px; justify-content: space-between; overflow: hidden; padding: 16px 24px; transition: height 0.3s 0.1s, box-shadow 0.3s; width: 100%; }
-@media screen and (max-width: 1270px) {
-  ._wrapper_12xha_1 ._headerPad_12xha_29 { height: 58px; padding: 8px 16px; }
-}
-._wrapper_12xha_1 ._headerPad_12xha_29 ._leftPart_12xha_50 { align-items: center; display: flex; gap: 40px; }
-._wrapper_12xha_1 ._headerPad_12xha_29 ._leftPart_12xha_50 ._leftPartNav_12xha_55 { align-items: center; display: flex; gap: 8px; }
-@media screen and (max-width: 1100px) {
-  ._wrapper_12xha_1 ._headerPad_12xha_29 ._leftPart_12xha_50 ._leftPartNav_12xha_55 { display: none; }
-}
-._wrapper_12xha_1 ._headerPad_12xha_29 ._rightPart_12xha_75 { align-items: center; display: flex; gap: 8px; height: 43px; }
-._wrapper_12xha_1 ._headerPad_12xha_29 ._rightPart_12xha_75 ._rightPartNav_12xha_81 { align-items: center; display: flex; gap: 8px; }
-@media screen and (max-width: 1270px) {
-  ._wrapper_12xha_1 ._headerPad_12xha_29 ._rightPart_12xha_75 ._rightPartNav_12xha_81 { display: none; }
-}
-._wrapper_12xha_1 ._headerPad_12xha_29 ._rightPart_12xha_75 ._headerLogIn_12xha_112 { height: 32px; }
-@media screen and (max-width: 1100px) {
-  ._wrapper_12xha_1 ._headerPad_12xha_29 ._rightPart_12xha_75 ._headerLogIn_12xha_112 { display: none; }
-}</style>
-<style></style>
-<style>._grid_1jgod_1 { column-gap: 24px; display: grid; grid-template-columns: repeat(12, minmax(0px, 1fr)); }
-@media screen and (max-width: 1190px) {
-  ._grid_1jgod_1 { column-gap: 16px; }
-}</style>
-<style>._pageContent_16umg_1 { margin: 0px auto; width: 1560px; }
-@media screen and (max-width: 1672px) {
-  ._pageContent_16umg_1 { width: calc(100% - 48px); }
-}
-@media screen and (max-width: 1430px) {
-  ._pageContent_16umg_1 { width: calc(100% - 32px); }
-}
-@media screen and (max-width: 980px) {
-  ._pageContent_16umg_1 { width: calc(100% - 16px); }
-}</style>
-<style>._wrapper_ts2zt_1 { margin: 0px auto; padding-top: 24px; width: 1608px; }
-@media screen and (max-width: 1672px) {
-  ._wrapper_ts2zt_1 { width: calc(100% - 32px); }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_ts2zt_1 { padding-top: 16px; }
-}
-@media screen and (max-width: 1030px) {
-  ._wrapper_ts2zt_1 { padding-top: 8px; width: calc(100% - 48px); }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_ts2zt_1 { width: calc(100% - 16px); }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_ts2zt_1 { width: calc(100% - 16px); }
-}</style>
-<style>._wrapper_xcxzc_1 { align-items: center; background: rgba(255, 255, 255, 0.2); border: 1px solid var(--HP-grey-03); border-radius: 8px; display: flex; height: 56px; padding: 7px 16px; position: relative; }
-._wrapper_xcxzc_1 ._rightButton_xcxzc_12 { border-left: 1px solid var(--HP-grey-03); padding-left: 8px; }
-._wrapper_xcxzc_1 ._rightButton_xcxzc_12:empty { display: none; }
-._wrapper_xcxzc_1:focus, ._wrapper_xcxzc_1:hover { border: 1px solid var(--HP-grey-05); outline: none; }
-._wrapper_xcxzc_1:focus ._rightButton_xcxzc_12, ._wrapper_xcxzc_1:hover ._rightButton_xcxzc_12 { border-left: 1px solid var(--HP-grey-05); }
-._wrapper_xcxzc_1 ._inputWrapper_xcxzc_26 { flex-grow: 1; position: relative; }
-._wrapper_xcxzc_1 ._inputWrapper_xcxzc_26 ._placeholder_xcxzc_30 { color: var(--HP-grey-05); font-size: 16px; font-weight: 400; left: 0px; pointer-events: none; position: absolute; top: 11px; transition: font-size 0.2s, top 0.2s; }
-._wrapper_xcxzc_1 ._inputWrapper_xcxzc_26 input { background: transparent; border: medium; color: var(--HP-black); font-family: Noto Sans; font-size: 14px; font-weight: 400; line-height: 150%; padding: 20px 0px 0px; width: 100%; }
-._wrapper_xcxzc_1 ._inputWrapper_xcxzc_26 input::placeholder { color: var(--HP-grey-03); }
-._wrapper_xcxzc_1 ._inputWrapper_xcxzc_26 input::placeholder { color: var(--HP-grey-03); }
-._white_xcxzc_59 { background: none; border: 1px solid var(--HP-grey-05); }
-._white_xcxzc_59 ._rightButton_xcxzc_12 { border-left: 1px solid var(--HP-grey-05); }
-._white_xcxzc_59 ._inputWrapper_xcxzc_26 input { color: var(--HP-white); }
-._white_xcxzc_59 ._inputWrapper_xcxzc_26 input::placeholder { color: var(--HP-grey-04); }
-._white_xcxzc_59 ._inputWrapper_xcxzc_26 input::placeholder { color: var(--HP-grey-04); }
-._white_xcxzc_59:focus, ._white_xcxzc_59:hover { border: 1px solid var(--HP-grey-03); outline: none; }
-._white_xcxzc_59:focus ._rightButton_xcxzc_12, ._white_xcxzc_59:hover ._rightButton_xcxzc_12 { border-left: 1px solid var(--HP-grey-03); }</style>
-<style>._link_i2igt_1 { cursor: pointer; height: fit-content; position: relative; width: fit-content; }
-._link_i2igt_1 ._underline_i2igt_11 { border-style: solid; border-top-width: 1px; bottom: 2px; left: 50%; position: absolute; transform: translate(-50%); transition: width 0.2s; width: 0px; }
-._link_i2igt_1._underlined_i2igt_24 ._underline_i2igt_11, ._link_i2igt_1:hover ._underline_i2igt_11 { width: 100%; }</style>
-<style>._wrapper_19h0h_1 { background: var(--HP-black); display: flex; justify-content: center; position: relative; width: 100%; z-index: 5; }
-._wrapper_19h0h_1 a { color: inherit; }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 { display: flex; flex-direction: column; gap: 136px; margin: 0px auto; padding: 104px 0px; width: 1560px; }
-@media screen and (max-width: 1672px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 { width: 1369px; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 { width: 1120px; }
-}
-@media screen and (max-width: 1190px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 { width: 910px; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 { gap: 64px; padding: 80px 0px; width: calc(100% - 32px); }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 { gap: 64px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 { display: flex; gap: 24px; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 { flex-wrap: wrap; gap: 16px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._logoWrapper_19h0h_57 { width: 240px; }
-@media screen and (max-width: 1672px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._logoWrapper_19h0h_57 { width: 207px; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._logoWrapper_19h0h_57 { width: 268px; }
-}
-@media screen and (max-width: 1190px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._logoWrapper_19h0h_57 { width: 215px; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._logoWrapper_19h0h_57 { margin-bottom: 64px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 { display: flex; gap: 24px; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 { gap: 16px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 { flex-direction: column; gap: 64px; width: 100%; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: 240px; }
-@media screen and (max-width: 1672px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: 207px; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: 268px; }
-}
-@media screen and (max-width: 1190px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: 215px; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: calc(-21.3333px + 33.3333vw); }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 { width: 100%; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 ._title_19h0h_124 { color: var(--HP-white); height: 26px; margin-bottom: 40px; }
-@media screen and (max-width: 980px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 ._title_19h0h_124:empty { display: none; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 ._list_19h0h_134 { display: flex; flex-direction: column; gap: 8px; }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._navigation_19h0h_80 ._navBlock_19h0h_96 ._list_19h0h_134 > * { padding: 8px 0px; }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 { flex-grow: 1; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 { margin-top: 64px; padding: 0px 282px; width: 100%; }
-}
-@media screen and (max-width: 1190px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 { padding: 0px 230px; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 { padding: 0px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 { margin-top: 48px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 ._title_19h0h_124 { color: var(--HP-white); margin-bottom: 24px; }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._navWrapper_19h0h_47 ._newsletter_19h0h_142 ._button_19h0h_171 { color: rgb(255, 255, 255); }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 { display: flex; justify-content: space-between; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 { align-items: flex-end; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 { align-items: flex-start; flex-direction: column-reverse; gap: 64px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 { align-items: flex-start; flex-direction: column-reverse; gap: 0px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 { display: flex; gap: 80px; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 { flex-direction: column; gap: 24px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 ._company_19h0h_207 { color: var(--HP-white); }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 ._links_19h0h_210 { align-items: center; display: flex; gap: 40px; }
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 ._links_19h0h_210 { align-items: flex-start; flex-direction: column; gap: 24px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._outerLinks_19h0h_197 ._links_19h0h_210 > a > * { color: var(--HP-white); }
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._policies_19h0h_225 { align-items: center; display: flex; gap: 40px; width: 504px; }
-@media screen and (max-width: 1672px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._policies_19h0h_225 { width: 490px; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._policies_19h0h_225 { width: auto; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._policies_19h0h_225 { align-items: flex-start; flex-direction: column; gap: 24px; margin-bottom: 64px; }
-}
-._wrapper_19h0h_1 ._footerContent_19h0h_12 ._socialsWrapper_19h0h_174 ._policies_19h0h_225 > * { color: var(--HP-white); }</style>
-<style></style>
-<style>._bodyContainer_11oj8_1 { background-image: url("urn:scrapbook:download:error:https://hackenproof.com/_nuxt/programs-page-bg-min.CDcfr0EJ.jpg"); background-repeat: no-repeat; background-size: 100% 414px; }
-@media screen and (max-width: 755px) {
-  ._bodyContainer_11oj8_1 { background-position: center top; background-size: auto 714px; }
-}
-._bodyContainer_11oj8_1 ._header_11oj8_12 ._headerPad_11oj8_12 { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.16); box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 1px; }</style>
-<style>._wrapper_x8xy3_1 { margin-bottom: 104px; }
-._wrapper_x8xy3_1 ._tabs_x8xy3_4 { border-bottom: 1px solid rgba(5, 5, 5, 0.08); width: 100%; }</style>
-<style>._wrapper_56yef_1 { gap: 16px 24px; display: grid; grid-template-columns: repeat(12, minmax(0px, 1fr)); grid-template-rows: auto auto; }
-@media screen and (max-width: 1190px) {
-  ._wrapper_56yef_1 { column-gap: 16px; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 { margin-bottom: 32px; }
-}
-._wrapper_56yef_1 ._titleBlock_56yef_18 { align-items: start; column-gap: 24px; display: grid; grid-area: 1 / 1 / 1 / 10; grid-template-columns: 128px auto; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 { grid-area: 1 / 1 / 1 / 9; grid-template-columns: 104px auto; }
-}
-@media screen and (max-width: 990px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 { margin-bottom: 0px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 { column-gap: 16px; grid-area: 1 / 1 / 1 / 13; grid-template-rows: repeat(3, auto); height: fit-content; }
-}
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._title_56yef_18 { align-self: center; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._title_56yef_18 { grid-area: 2 / 1 / 2 / 3; margin-top: 16px; }
-}
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._logo_56yef_55 { border-radius: 50%; grid-area: 1 / 1 / 4 / 1; height: 128px; object-fit: cover; object-position: center center; width: 128px; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._logo_56yef_55 { height: 104px; width: 104px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._logo_56yef_55 { grid-area: 1 / 1 / 1 / 1; }
-}
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._tags_56yef_74 { align-items: center; display: flex; gap: 16px; grid-area: 1 / 2 / 1 / 2; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._tags_56yef_74 { align-self: flex-end; margin-bottom: 4px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._tags_56yef_74 { align-items: flex-start; align-self: center; flex-direction: column; }
-}
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._tags_56yef_74 ._tag_56yef_74 { display: flex; gap: 8px; line-height: 16px; }
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 { color: var(--HP-grey-05); display: flex; gap: 8px; grid-area: 3 / 2 / 3 / 2; line-height: 27px; }
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 ._company_56yef_105 { font-weight: 600; line-height: 27px; text-decoration: underline; }
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 ._company_56yef_105:hover { text-decoration: underline; }
-._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 a { color: inherit; }
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 { margin-top: 4px; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._titleBlock_56yef_18 ._links_56yef_98 { grid-area: 3 / 1 / 3 / 3; }
-}
-._wrapper_56yef_1 ._actionButtons_56yef_126 { align-self: center; display: flex; flex-direction: column; gap: 16px; grid-area: 2 / 10 / 2 / 13; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126 { grid-area: 2 / 9 / 2 / 13; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126 { align-self: flex-end; grid-area: 2 / 6 / 2 / 13; }
-  ._wrapper_56yef_1 ._actionButtons_56yef_126._bounty_56yef_143 { grid-area: 2 / 7 / 2 / 13; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126 { flex-direction: column; grid-area: 3 / 1 / 3 / 13; }
-  ._wrapper_56yef_1 ._actionButtons_56yef_126._bounty_56yef_143 { grid-area: 3 / 1 / 3 / 13; }
-}
-._wrapper_56yef_1 ._actionButtons_56yef_126 ._button_56yef_156 { gap: 16px; }
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126 ._button_56yef_156 { width: calc(50% - 8px); }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126 ._button_56yef_156 { width: 100%; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._actionButtons_56yef_126._bounty_56yef_143 ._button_56yef_156 { width: 100%; }
-}
-._wrapper_56yef_1 ._status_56yef_174 { align-self: flex-end; backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 1px; grid-area: 1 / 10 / 1 / 13; padding: 16px 24px; }
-._wrapper_56yef_1 ._status_56yef_174 ._requirementsWrapper_56yef_184 { border-bottom: 1px solid rgba(5, 5, 5, 0.06); display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; padding-bottom: 16px; }
-._wrapper_56yef_1 ._status_56yef_174 ._requirementsWrapper_56yef_184 ._requirement_56yef_184 { align-items: center; color: var(--HP-violet-03); display: flex; gap: 8px; }
-._wrapper_56yef_1 ._status_56yef_174 ._livenessWrapper_56yef_198 { align-items: center; display: flex; flex-direction: row-reverse; justify-content: space-between; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_56yef_1 ._status_56yef_174 { grid-area: 1 / 9 / 1 / 13; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._status_56yef_174 { align-self: flex-end; grid-area: 2 / 1 / 2 / 6; padding: 16px; }
-  ._wrapper_56yef_1 ._status_56yef_174._bounty_56yef_143 { grid-area: 2 / 1 / 2 / 7; }
-}
-@media screen and (max-width: 754px) {
-  ._wrapper_56yef_1 ._status_56yef_174 { grid-area: 2 / 1 / 2 / 13; margin-top: 24px; }
-  ._wrapper_56yef_1 ._status_56yef_174._bounty_56yef_143 { grid-area: 2 / 1 / 2 / 13; }
-}
-._wrapper_56yef_1 ._status_56yef_174 ._liveness_56yef_198 { min-width: unset; width: fit-content; }
-@media screen and (max-width: 980px) {
-  ._wrapper_56yef_1 ._status_56yef_174 ._liveness_56yef_198 { min-width: 50px; }
-}
-._wrapper_56yef_1 ._status_56yef_174 ._time_56yef_240 { align-items: center; color: var(--HP-grey-05); display: flex; gap: 6px; }</style>
-<style>._tag_1ei2g_1 { align-items: center; border-radius: 0px 0px 0px 8px; display: flex; overflow: hidden; position: absolute; right: 0px; top: 0px; }
-._tag_1ei2g_1 ._triaged_1ei2g_10 { background: var(--HP-black); }
-._tag_1ei2g_1 ._dualDefense_1ei2g_13, ._tag_1ei2g_1 ._external_1ei2g_28, ._tag_1ei2g_1 ._hiddenGem_1ei2g_25, ._tag_1ei2g_1 ._triaged_1ei2g_10 { align-items: center; display: flex; gap: 8px; padding: 4px 8px; }
-._tag_1ei2g_1 ._dualDefense_1ei2g_13 ._label_1ei2g_40, ._tag_1ei2g_1 ._external_1ei2g_28 ._label_1ei2g_40, ._tag_1ei2g_1 ._hiddenGem_1ei2g_25 ._label_1ei2g_40, ._tag_1ei2g_1 ._triaged_1ei2g_10 ._label_1ei2g_40 { color: var(--HP-white); white-space: nowrap; }
-._tag_1ei2g_1 ._dualDefense_1ei2g_13 img, ._tag_1ei2g_1 ._external_1ei2g_28 img, ._tag_1ei2g_1 ._hiddenGem_1ei2g_25 img, ._tag_1ei2g_1 ._triaged_1ei2g_10 img { height: 16px; width: 16px; }
-._static_1ei2g_22 { border-radius: 4px; position: static; }</style>
-<style>._hiddenH1_1ncpm_2 { position: absolute; visibility: hidden; }</style>
-<style>._tooltipWrapper_qu2qj_1 { position: relative; }
-._tooltipWrapper_qu2qj_1 ._tooltip_qu2qj_1 { display: flex; justify-content: center; opacity: 0; pointer-events: none; position: absolute; transition: opacity 0.2s; width: 100%; }
-._tooltipWrapper_qu2qj_1 ._tooltip_qu2qj_1 ._tooltipContent_qu2qj_13 { background: var(--HP-white,#fff); border: 1px solid rgba(5, 5, 5, 0.08); border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 16px; max-width: 210px; padding: 8px 16px; }
-._tooltipWrapper_qu2qj_1 ._tooltip_qu2qj_1._top_qu2qj_21 { bottom: calc(100% + 4px); }
-._tooltipWrapper_qu2qj_1 ._tooltip_qu2qj_1 ._content_qu2qj_27 { text-align: center; }
-._tooltipWrapper_qu2qj_1:hover ._tooltip_qu2qj_1 { opacity: 1; pointer-events: all; }</style>
-<style>@keyframes _pulse1_1p60c_1 {
-  0% { opacity: 0; }
-  33% { opacity: 0.4; }
-  66% { opacity: 0.4; }
-  100% { opacity: 0; }
-}
-@keyframes _pulse2_1p60c_1 {
-  0% { opacity: 0; }
-  33% { opacity: 0; }
-  66% { opacity: 0.2; }
-  100% { opacity: 0; }
-}
-._status_1p60c_29 { align-items: center; display: flex; gap: 8px; min-width: 64px; }
-._status_1p60c_29 ._dot_1p60c_35 { border-radius: 50%; height: 6px; position: relative; width: 6px; }
-._status_1p60c_29 ._animated_1p60c_41::after, ._status_1p60c_29 ._animated_1p60c_41::before { background-color: var(--success); border-radius: 50%; content: ""; position: absolute; }
-._status_1p60c_29 ._animated_1p60c_41::before { animation: 3s infinite _pulse1_1p60c_1; height: 10px; left: -2px; top: -2px; width: 10px; }
-._status_1p60c_29 ._animated_1p60c_41::after { animation: 3s infinite _pulse2_1p60c_1; height: 14px; left: -4px; top: -4px; width: 14px; }</style>
-<style>._wrapper_1cjrq_1 { display: flex; gap: 24px; overflow: auto; }
-@media screen and (max-width: 754px) {
-  ._wrapper_1cjrq_1 { gap: 8px; }
-}
-._wrapper_1cjrq_1 ._tab_1cjrq_11 { border-bottom: 2px solid transparent; color: var(--HP-grey-05); cursor: pointer; padding: 8px 16px; transition: border-bottom 0.2s, color 0.2s; white-space: nowrap; }
-._wrapper_1cjrq_1 ._tab_1cjrq_11._active_1cjrq_19 { border-bottom: 2px solid var(--HP-black); color: var(--HP-black); }
-._wrapper_1cjrq_1 ._tab_1cjrq_11:hover { color: var(--HP-black); }</style>
-<style>._wrapper_1s8v7_1 { padding-top: 40px; }
-._wrapper_1s8v7_1 a { color: inherit; text-decoration: underline; }
-@media screen and (max-width: 980px) {
-  ._wrapper_1s8v7_1 { row-gap: 40px; }
-}
-._wrapper_1s8v7_1 ._content_1s8v7_13 { grid-area: 1 / 1 / 1 / 10; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_1s8v7_1 ._content_1s8v7_13 { grid-area: 1 / 1 / 1 / 9; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_1s8v7_1 ._content_1s8v7_13 { grid-area: 2 / 1 / 2 / 13; }
-}
-._wrapper_1s8v7_1 ._content_1s8v7_13 ._tabsComponent_1s8v7_26 { border-bottom: 1px solid rgba(5, 5, 5, 0.08); border-top: 1px solid rgba(5, 5, 5, 0.08); flex-wrap: wrap; gap: 16px; margin-bottom: 32px; padding: 32px 0px; }
-@media screen and (max-width: 980px) {
-  ._wrapper_1s8v7_1 ._content_1s8v7_13 ._tabsComponent_1s8v7_26 { flex-wrap: nowrap; overflow-x: auto; }
-}
-._wrapper_1s8v7_1 ._content_1s8v7_13 ._customBlocksWrapper_1s8v7_40 { display: contents; }
-._wrapper_1s8v7_1 ._content_1s8v7_13 ._description_1s8v7_43 { margin-bottom: 32px; }
-._wrapper_1s8v7_1 ._aside_1s8v7_46 { display: flex; flex-direction: column; gap: 16px; grid-area: 1 / 10 / 1 / 13; }
-@media screen and (max-width: 1430px) {
-  ._wrapper_1s8v7_1 ._aside_1s8v7_46 { grid-area: 1 / 9 / 1 / 13; }
-}
-@media screen and (max-width: 980px) {
-  ._wrapper_1s8v7_1 ._aside_1s8v7_46 { grid-area: 1 / 1 / 1 / 13; }
-}</style>
-<style>._markdown_zg4j4_1 { background: transparent; font-family: Noto Sans !important; }
-._markdown_zg4j4_1, ._markdown_zg4j4_1 > * { color: var(--HP-black); }
-._markdown_zg4j4_1 ul li { list-style-type: disc !important; }</style>
-<style>._wrapper_11iwx_1 { display: flex; gap: 8px; }
-._wrapper_11iwx_1 ._tab_11iwx_5._activeTab_11iwx_9 { background: var(--HP-black); }
-._wrapper_11iwx_1 ._tab_11iwx_5._activeTab_11iwx_9 ._textWrapper_11iwx_12 { color: var(--HP-white); }</style>
-<style>._wrapper_1xr9r_1 { display: flex; flex-direction: column; gap: 24px; margin-bottom: 24px; }
-._wrapper_1xr9r_1 ._title_1xr9r_7 { text-transform: uppercase; }
-@media screen and (max-width: 754px) {
-  ._wrapper_1xr9r_1 ._desktopTable_1xr9r_11 { display: none; }
-}</style>
-<style>._wrapper_1yvep_1 { align-items: stretch; border: 1px solid rgba(5, 5, 5, 0.08); border-radius: 8px; display: grid; grid-template-columns: repeat(4, minmax(50px, 1fr)); overflow: hidden; width: 100%; }
-._wrapper_1yvep_1 tbody, ._wrapper_1yvep_1 thead, ._wrapper_1yvep_1 tr { display: contents; }
-._wrapper_1yvep_1 td, ._wrapper_1yvep_1 th { color: var(--HP-grey-05); padding: 24px; text-align: left; }
-._wrapper_1yvep_1 th, ._wrapper_1yvep_1 tr:not(:last-child) td { border-bottom: 1px solid rgba(5, 5, 5, 0.08); }
-._wrapper_1yvep_1 td { color: var(--HP-black); }
-._wrapper_1yvep_1 ._cellWrapper_1yvep_31 { align-items: flex-start; display: flex; }</style>
-<style>._wrapper_1eo5d_1 { display: flex; flex: 0 1 fit-content; flex-direction: column; gap: 6px; width: 0px; }</style>
-<style>._copy_d4b8r_1 { position: relative; width: 100%; }
-._copy_d4b8r_1 ._copyView_d4b8r_5 { align-items: center; background: rgba(5, 5, 5, 0.02); border-radius: 8px; cursor: pointer; display: flex; gap: 16px; padding: 4px 8px; transition: opacity 0.3s; }
-._copy_d4b8r_1 ._copyView_d4b8r_5 ._text_d4b8r_15 { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; transition: opacity 0.3s; white-space: nowrap; }
-._copy_d4b8r_1 ._copyView_d4b8r_5 ._tooltip_d4b8r_22 { height: 14px; }
-._copy_d4b8r_1 ._copyView_d4b8r_5 ._tooltipContent_d4b8r_25 { white-space: nowrap; }
-._copy_d4b8r_1 ._copyView_d4b8r_5 ._icon_d4b8r_28 { flex-shrink: 0; height: 14px; opacity: 0.6; transition: opacity 0.3s; width: 14px; }
-._copy_d4b8r_1 ._copyView_d4b8r_5:hover ._icon_d4b8r_28 { opacity: 1; }
-._copy_d4b8r_1 ._copyView_d4b8r_5:hover ._text_d4b8r_15 { opacity: 0.6; }
-._copy_d4b8r_1 ._success_d4b8r_45 { align-items: center; background: rgba(0, 143, 75, 0.08); border-radius: 8px; display: flex; gap: 4px; height: 100%; justify-content: center; left: 0px; opacity: 0; pointer-events: none; position: absolute; top: 0px; transition: opacity 0.3s; width: 100%; }
-._copy_d4b8r_1 ._success_d4b8r_45 ._copied_d4b8r_61 { color: var(--success); }</style>
-<style>._status_1ya0c_1 { align-items: center; display: flex; font-weight: 400; gap: 4px; min-width: min-content; }
-._status_1ya0c_1 ._dot_1ya0c_9 { border-radius: 50%; flex-shrink: 0; height: 6px; width: 6px; }</style>
-<style></style>
-<style>._infoBlock_ncv6w_1 ._blockTitle_ncv6w_4, ._infoBlock_ncv6w_1 ._markdown_ncv6w_1 { margin-bottom: 24px; }</style>
-<style>._range_3dfu2_1 { margin-bottom: 16px; }
-._cardBlockTitle_3dfu2_17 { width: 100%; }</style>
-<style>._labelWrapper_vx2bo_1 { align-items: center; display: flex; gap: 8px; width: fit-content; }
-._labelWrapper_vx2bo_1._underline_vx2bo_7 { border-bottom: 1px dashed var(--HP-black); }
-._wrapper_vx2bo_11 { background: var(--HP-white); border: 1px solid rgba(5, 5, 5, 0.08); border-radius: 8px; }
-._wrapper_vx2bo_11 ._label_vx2bo_1 { border-bottom: 1px solid rgba(5, 5, 5, 0.08); padding: 16px 24px; }
-._wrapper_vx2bo_11 ._content_vx2bo_20 { display: flex; flex-direction: column; gap: 8px; padding: 16px 24px 24px; }</style>
-<style>._row_1qc0d_1 { align-items: center; display: flex; gap: 16px; justify-content: space-between; width: 100%; }
-._row_1qc0d_1 ._leftPart_1qc0d_8 { color: var(--HP-grey-05); display: flex; overflow: hidden; }
-._row_1qc0d_1 ._rightPart_1qc0d_13 { display: flex; flex: 1 1 0%; justify-content: end; }</style>
-<style>._row_x8m5n_1 { align-items: center; display: flex; justify-content: space-between; width: 100%; }
-._row_x8m5n_1 ._label_x8m5n_7 { color: var(--HP-grey-05); }</style>
-<style>._icon_h0kxc_1 { height: 16px; }
-._tagsWrapper_h0kxc_5 { display: flex; flex-wrap: wrap; gap: 8px; }</style>
-<style>._tag_15pro_1 { border-radius: 4px; gap: 8px; padding: 8px 16px; white-space: nowrap; width: fit-content; }
-._tag_15pro_1, ._tag_15pro_1 ._icon_15pro_10 { align-items: center; display: flex; }
-._outlined_15pro_18 { border: 1px solid var(--HP-black); }
-._small_15pro_26 { padding: 4px 8px; }</style>
-<style></style>
-<style>._cardBlockTitle_afq9y_1 { width: 100%; }
-._labelRow_afq9y_5 { align-items: center; display: flex; justify-content: space-between; width: 100%; }
-._hackers_afq9y_16, ._labelRow_afq9y_5 ._title_afq9y_11 { display: flex; gap: 8px; }
-._hackers_afq9y_16 { flex-direction: column; flex-grow: 1; width: 1%; }
-._viewAll_afq9y_24 { border-bottom: 1px solid var(--HP-grey-05); color: var(--HP-grey-05); cursor: pointer; }</style>
-<style>._wrapper_m5w7q_1 { align-items: center; display: flex; gap: 8px; max-width: 100%; width: 100%; }
-._wrapper_m5w7q_1 ._avatarWrapper_m5w7q_8 { height: 48px; position: relative; }
-._wrapper_m5w7q_1 ._avatarWrapper_m5w7q_8 ._avatar_m5w7q_8 { border-radius: 50%; height: 48px; object-fit: cover; object-position: center center; width: 48px; }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 { display: flex; flex-basis: content; flex-direction: column; flex-shrink: 1; max-width: calc(100% - 56px); }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 ._title_m5w7q_48 { align-items: center; color: var(--HP-black); display: flex; gap: 8px; }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 ._title_m5w7q_48 ._nickname_m5w7q_54 { display: block; flex-basis: fit-content; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 ._title_m5w7q_48 ._checkIcon_m5w7q_61 { height: 16px; margin-top: 2px; width: 16px; }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 ._title_m5w7q_48 ._kyc_m5w7q_66 { background: var(--HP-black); border-radius: 10px; color: var(--HP-white); margin-top: 2px; padding: 0px 8px; }
-._wrapper_m5w7q_1 ._personDataWrapper_m5w7q_41 ._name_m5w7q_92 { color: var(--HP-grey-05); display: block; flex-basis: fit-content; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }</style>
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/entry.DHeNoHn0.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/swiper-vue.DCASaf05.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Tabs.Cgg-lIEx.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/useProgram.B7OtRwLW.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/HackenproofTag.DyscJjUe.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/HiddenH1.CPOIUA_2.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Tooltip.DH2rvgNc.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/link-icon.CoSnI2Fb.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/useTabsHistory.C60K-vld.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Skeleton.BDYSAhbM.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Block.CCOQgf5L.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Pick.Bmq8z2K-.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Tag.CRLpPWLw.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/TitleRow.Cbn1HyE4.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Severity.BSIrM0AY.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/PersonCard.CTV6iC4m.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Component.DjI4KhzN.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Pagination.Bz5VCxGZ.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/PersonCardSkeleton.DPOqMlOZ.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Item.DhbhSsnK.css">
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/NoResults.BYGc4Ogd.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Overview | Kaia Bug Bounty</title>
+<link rel="stylesheet" href="1de98341b7e33ab1.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: 'Noto Sans', sans-serif; color: #050505; background: #fff; }
+a { text-decoration: none; color: inherit; }
 
+.nav-link { color: #050505; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 6px; transition: background 0.2s; white-space: nowrap; }
+.nav-link:hover { background: rgba(5,5,5,0.06); }
+.nav-link.active { border-bottom: 2px solid #050505; }
 
+.footer-link { color: rgba(255,255,255,0.7); font-size: 14px; font-weight: 500; transition: color 0.2s; }
+.footer-link:hover { color: #fff; }
 
+.page-content { max-width: 1560px; margin: 0 auto; padding: 0 24px 80px; }
+.page-section { margin-bottom: 48px; }
+.page-section h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; color: #050505; }
 
+.scope-table { width: 100%; border: 1px solid rgba(5,5,5,0.1); border-radius: 8px; border-collapse: collapse; overflow: hidden; }
+.scope-table th { background: #f2f2f2; color: #6b6b6b; font-size: 12px; font-weight: 600; text-align: left; padding: 14px 20px; border-bottom: 1px solid rgba(5,5,5,0.1); }
+.scope-table td { padding: 14px 20px; font-size: 14px; border-bottom: 1px solid rgba(5,5,5,0.06); }
+.scope-table tr:last-child td { border-bottom: none; }
 
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+.section-card { background: #fff; border: 1px solid rgba(5,5,5,0.1); border-radius: 12px; padding: 28px; }
+.section-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 12px; color: #050505; }
+.section-card p { font-size: 14px; line-height: 1.6; color: #6b6b6b; }
 
+.main-grid { display: grid; grid-template-columns: 1fr 320px; gap: 32px; align-items: start; padding-top: 40px; }
 
+.sidebar-card { background: #fff; border: 1px solid rgba(5,5,5,0.1); border-radius: 12px; padding: 24px; margin-bottom: 16px; }
+.sidebar-card .card-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: #6b6b6b; border-bottom: 1px solid rgba(5,5,5,0.08); padding-bottom: 12px; margin-bottom: 16px; }
 
+.hero { background: linear-gradient(135deg, #0d0620 0%, #1a0a3d 100%); padding: 100px 0 80px; }
+.hero-inner { max-width: 1560px; margin: 0 auto; padding: 0 24px; }
+.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(0,143,75,0.15); border: 1px solid rgba(0,143,75,0.4); border-radius: 100px; padding: 6px 14px; margin-bottom: 28px; }
+.hero-badge span { color: #00d97e; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.hero h1 { color: #fff; font-size: clamp(36px, 5vw, 64px); font-weight: 800; margin: 0 0 20px; line-height: 1.1; }
+.hero-subtitle { color: rgba(255,255,255,0.7); font-size: 18px; line-height: 1.6; max-width: 640px; margin: 0 0 36px; }
+.hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 60px; }
+.btn-primary-hero { background: #fff; color: #050505; border: none; border-radius: 8px; height: 52px; padding: 0 28px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.btn-outline-hero { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.5); border-radius: 8px; height: 52px; padding: 0 28px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; transition: border-color 0.2s; }
+.btn-outline-hero:hover { border-color: #fff; }
+.stats-row { display: flex; gap: 40px; flex-wrap: wrap; }
+.stat-item { min-width: 120px; }
+.stat-value { color: #fff; font-size: 32px; font-weight: 800; line-height: 1; margin-bottom: 6px; }
+.stat-label { color: rgba(255,255,255,0.5); font-size: 13px; font-weight: 500; }
 
+.reward-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(5,5,5,0.06); font-size: 14px; }
+.reward-row:last-child { border-bottom: none; }
+.reward-label { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.reward-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.reward-amount { color: #6b6b6b; font-weight: 500; }
 
+.stat-row-sidebar { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(5,5,5,0.06); font-size: 14px; }
+.stat-row-sidebar:last-child { border-bottom: none; }
 
+@keyframes pulse1 { 0% { opacity: 0; } 33% { opacity: 0.4; } 66% { opacity: 0.4; } 100% { opacity: 0; } }
+@keyframes pulse2 { 0% { opacity: 0; } 33% { opacity: 0; } 66% { opacity: 0.2; } 100% { opacity: 0; } }
+.live-dot { background-color: #008f4b; border-radius: 50%; height: 6px; width: 6px; position: relative; display: inline-block; flex-shrink: 0; }
+.live-dot::before { animation: 3s infinite pulse1; background-color: #008f4b; border-radius: 50%; content: ""; position: absolute; height: 10px; left: -2px; top: -2px; width: 10px; }
+.live-dot::after { animation: 3s infinite pulse2; background-color: #008f4b; border-radius: 50%; content: ""; position: absolute; height: 14px; left: -4px; top: -4px; width: 14px; }
 
+.req-list { list-style: none; padding: 0; margin: 8px 0 0; }
+.req-list li { font-size: 12px; color: #6b6b6b; padding: 4px 0; display: flex; align-items: center; gap: 6px; }
+.req-list li::before { content: "·"; color: #331083; font-weight: 900; font-size: 18px; }
 
+.rules-list { list-style: none; padding: 0; margin: 0; }
+.rules-list li { font-size: 14px; line-height: 1.6; color: #444; padding: 10px 0; border-bottom: 1px solid rgba(5,5,5,0.06); display: flex; gap: 12px; }
+.rules-list li:last-child { border-bottom: none; }
+.rules-list li::before { content: "→"; color: #331083; flex-shrink: 0; font-weight: 700; }
 
+.elig-list { list-style: none; padding: 0; margin: 0; }
+.elig-list li { font-size: 14px; line-height: 1.6; color: #444; padding: 10px 0; border-bottom: 1px solid rgba(5,5,5,0.06); display: flex; gap: 12px; }
+.elig-list li:last-child { border-bottom: none; }
+.elig-list li::before { content: "✓"; color: #008f4b; flex-shrink: 0; font-weight: 700; }
 
+.doc-links { display: flex; flex-direction: column; gap: 12px; }
+.doc-link-item { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid rgba(5,5,5,0.1); border-radius: 8px; transition: background 0.2s; }
+.doc-link-item:hover { background: #f8f7ff; }
+.doc-link-item .doc-icon { width: 36px; height: 36px; border-radius: 8px; background: #f0ebff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 16px; }
+.doc-link-item .doc-title { font-size: 14px; font-weight: 600; color: #050505; }
+.doc-link-item .doc-url { font-size: 12px; color: #6b6b6b; margin-top: 2px; }
 
+.severity-badge { display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.badge-critical { background: rgba(175,36,186,0.12); color: #af24ba; }
+.badge-high { background: rgba(237,145,8,0.12); color: #ed9108; }
+.badge-medium { background: rgba(230,200,0,0.15); color: #8a7800; }
+.badge-low { background: rgba(0,119,225,0.12); color: #0077e1; }
 
+@media (max-width: 980px) { .main-grid { grid-template-columns: 1fr; } .sidebar { order: -1; } }
+@media (max-width: 768px) { .main-nav { display: none; } .page-content { padding: 0 16px 60px; } .cards-grid { grid-template-columns: 1fr; } .hero { padding: 60px 0 48px; } }
+</style>
+</head>
+<body>
 
+<!-- HEADER -->
+<header style="position: sticky; top: 0; z-index: 100; margin-bottom: 0; padding: 12px 0;">
+  <div style="max-width: 1560px; margin: 0 auto; padding: 0 24px;">
+    <div style="align-items: center; backdrop-filter: blur(24px); background: rgba(255,255,255,0.7); border: 1px solid #f2f2f2; border-radius: 8px; display: flex; height: 74px; justify-content: space-between; padding: 16px 24px;">
+      <div style="align-items: center; display: flex; gap: 40px;">
+        <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 2 16 2Z" fill="#331083"/>
+            <path d="M16 12C16 12 12 16 12 20C12 22.2 13.8 24 16 24C18.2 24 20 22.2 20 20C20 16 16 12 16 12Z" fill="#b291ff"/>
+          </svg>
+          <span class="typography HP-Subtitle-02-d defaultFamily montserrat" style="color: #050505; font-weight: 700;">Kaia Bug Bounty</span>
+        </a>
+        <nav style="display: flex; gap: 8px; flex-wrap: wrap;" class="main-nav">
+          <a href="index.html" class="nav-link active">Overview</a>
+          <a href="mainnet.html" class="nav-link">Mainnet</a>
+          <a href="testnet.html" class="nav-link">Testnet</a>
+          <a href="smart-contracts.html" class="nav-link">Smart Contracts</a>
+          <a href="prizes.html" class="nav-link">Prizes</a>
+          <a href="documentation.html" class="nav-link">Documentation</a>
+        </nav>
+      </div>
+      <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer">
+        <button style="background: #050505; color: #fff; border: none; border-radius: 8px; height: 44px; padding: 0 24px; cursor: pointer; font-size: 15px; font-weight: 600; font-family: inherit;">Submit Report</button>
+      </a>
+    </div>
+  </div>
+</header>
 
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="live-dot"></span>
+      <span>Live Program</span>
+    </div>
+    <h1>Kaia Bug Bounty Program</h1>
+    <p class="hero-subtitle">Secure the future of Kaia blockchain. Find vulnerabilities, earn rewards up to $50,000.</p>
+    <div class="hero-ctas">
+      <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer">
+        <button class="btn-primary-hero">Submit a Report</button>
+      </a>
+      <a href="prizes.html">
+        <button class="btn-outline-hero">View Prizes</button>
+      </a>
+    </div>
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-value">$2.4M+</div>
+        <div class="stat-label">Total Paid</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">86</div>
+        <div class="stat-label">Active Researchers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">142</div>
+        <div class="stat-label">Bugs Resolved</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">$50,000</div>
+        <div class="stat-label">Max Reward</div>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- MAIN CONTENT -->
+<main class="page-content">
+  <div class="main-grid">
 
+    <!-- LEFT COLUMN -->
+    <div class="left-col">
 
+      <!-- In Scope -->
+      <section class="page-section">
+        <h2>In Scope</h2>
+        <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 20px;">The following assets are within scope for the Kaia Bug Bounty Program. Security researchers should focus their efforts on these targets. Vulnerabilities discovered outside this scope will not be eligible for rewards. Please read the full program rules before beginning any testing activities.</p>
+        <table class="scope-table">
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th>Type</th>
+              <th>Severity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/kaiachain/kaia" target="_blank" rel="noopener noreferrer" style="color: #331083; font-weight: 500;">https://github.com/kaiachain/kaia</a></td>
+              <td>Protocol</td>
+              <td><span class="severity-badge badge-critical">Critical</span></td>
+            </tr>
+            <tr>
+              <td>Kaia Mainnet (chain ID 8217)</td>
+              <td>Blockchain</td>
+              <td><span class="severity-badge badge-critical">Critical</span></td>
+            </tr>
+            <tr>
+              <td>Kaia Consensus Layer</td>
+              <td>Protocol</td>
+              <td><span class="severity-badge badge-critical">Critical</span></td>
+            </tr>
+            <tr>
+              <td>JSON-RPC API Endpoints</td>
+              <td>API</td>
+              <td><span class="severity-badge badge-high">High</span></td>
+            </tr>
+            <tr>
+              <td>kaia.io web application</td>
+              <td>Web App</td>
+              <td><span class="severity-badge badge-medium">Medium</span></td>
+            </tr>
+            <tr>
+              <td>System Smart Contracts</td>
+              <td>Smart Contract</td>
+              <td><span class="severity-badge badge-critical">Critical</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
+      <!-- Focus Areas -->
+      <section class="page-section">
+        <h2>Focus Areas</h2>
+        <div class="cards-grid">
+          <div class="section-card">
+            <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #1a0a3d, #331083); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b291ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </div>
+            <h3>Protocol Security</h3>
+            <p>Consensus attacks, double spending, network exploits affecting blockchain integrity and finality. Security researchers should focus on vulnerabilities that could compromise the Kaia network's consensus mechanism or allow attackers to manipulate the blockchain state.</p>
+          </div>
+          <div class="section-card">
+            <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #1a0a3d, #331083); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b291ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="15"></line><line x1="15" y1="9" x2="9" y2="15"></line></svg>
+            </div>
+            <h3>Smart Contract Bugs</h3>
+            <p>Reentrancy, integer overflows, access control flaws, flash loan exploits in system contracts. These vulnerabilities in Kaia's system smart contracts could lead to unauthorized fund transfers or governance manipulation.</p>
+          </div>
+          <div class="section-card">
+            <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #1a0a3d, #331083); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b291ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3>Web &amp; API Security</h3>
+            <p>XSS, injection flaws, authentication bypasses in kaia.io and JSON-RPC endpoints. API vulnerabilities could expose sensitive data or allow unauthorized transaction broadcasting.</p>
+          </div>
+        </div>
+      </section>
 
+      <!-- Program Rules -->
+      <section class="page-section">
+        <h2>Program Rules</h2>
+        <div style="background: #fafafa; border: 1px solid rgba(5,5,5,0.08); border-radius: 12px; padding: 24px;">
+          <ul class="rules-list">
+            <li>Avoid using web application scanners for automatic vulnerability searching which generates massive traffic.</li>
+            <li>Make every effort not to damage or restrict the availability of products, services, or infrastructure.</li>
+            <li>Avoid compromising any personal data, interruption, or degradation of any service.</li>
+            <li>Don't access or modify other user data — localize all tests to your own accounts.</li>
+            <li>Perform testing only within the defined scope listed above.</li>
+            <li>Don't exploit any DoS/DDoS vulnerabilities, social engineering attacks, or spam.</li>
+            <li>Don't spam forms or account creation flows using automated scanners.</li>
+            <li>In case you find chain vulnerabilities, we'll pay only for the vulnerability with the highest severity.</li>
+            <li>Don't break any law and stay in the defined scope at all times.</li>
+            <li>Any details of found vulnerabilities must not be communicated to anyone who is not a HackenProof Team or an authorized employee of this Company without appropriate permission.</li>
+          </ul>
+        </div>
+      </section>
 
+      <!-- Disclosure Guidelines -->
+      <section class="page-section">
+        <h2>Disclosure Guidelines</h2>
+        <div style="background: #fff8e1; border: 1px solid rgba(230,200,0,0.4); border-radius: 12px; padding: 24px;">
+          <ul class="rules-list">
+            <li>Do not discuss this program or any vulnerabilities (even resolved ones) outside of the program without express consent from the organization.</li>
+            <li>No vulnerability disclosure, including partial, is allowed for the moment.</li>
+            <li>Please do <strong>NOT</strong> publish or discuss bugs publicly through any channel, including social media, blogs, or conference talks.</li>
+          </ul>
+        </div>
+      </section>
 
+      <!-- Eligibility -->
+      <section class="page-section">
+        <h2>Eligibility and Coordinated Disclosure</h2>
+        <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 20px;">To be eligible for a bounty reward, all of the following conditions must be met. Failure to comply with any requirement may result in disqualification.</p>
+        <div style="background: #fafafa; border: 1px solid rgba(5,5,5,0.08); border-radius: 12px; padding: 24px;">
+          <ul class="elig-list">
+            <li>You must be the first reporter of a vulnerability.</li>
+            <li>The vulnerability must be a qualifying vulnerability as defined by the program scope.</li>
+            <li>Any vulnerability found must be reported no later than 24 hours after discovery and exclusively through hackenproof.com.</li>
+            <li>You must send a clear textual description of the report along with steps to reproduce the issue — include attachments such as screenshots or proof of concept code as necessary.</li>
+            <li>You must not be a former or current employee of Kaia Foundation or one of its contractors.</li>
+            <li>ONLY USE the email address under which you registered your HackenProof account (in case of violation, no bounty can be awarded).</li>
+            <li>Provide detailed but to-the-point reproduction steps that are easy for the triage team to follow.</li>
+            <li>AI-generated reports without a runnable PoC are not accepted under this program.</li>
+          </ul>
+        </div>
+      </section>
 
+      <!-- Documentation -->
+      <section class="page-section">
+        <h2>Documentation &amp; Resources</h2>
+        <p style="font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 20px;">Familiarize yourself with the Kaia architecture before submitting reports. The following resources are recommended for all participating security researchers.</p>
+        <div class="doc-links">
+          <a href="https://docs.kaia.io" target="_blank" rel="noopener noreferrer" class="doc-link-item">
+            <div class="doc-icon">📚</div>
+            <div>
+              <div class="doc-title">Official Developer Docs</div>
+              <div class="doc-url">docs.kaia.io</div>
+            </div>
+          </a>
+          <a href="https://github.com/kaiachain" target="_blank" rel="noopener noreferrer" class="doc-link-item">
+            <div class="doc-icon">⚡</div>
+            <div>
+              <div class="doc-title">Kaia GitHub Organization</div>
+              <div class="doc-url">github.com/kaiachain</div>
+            </div>
+          </a>
+          <a href="documentation.html" class="doc-link-item">
+            <div class="doc-icon">🛠</div>
+            <div>
+              <div class="doc-title">Local Deploy Guide</div>
+              <div class="doc-url">Set up a local Kaia node for safe testing</div>
+            </div>
+          </a>
+        </div>
+      </section>
 
+    </div><!-- end left-col -->
 
+    <!-- SIDEBAR -->
+    <aside class="sidebar" style="position: sticky; top: 100px;">
 
+      <!-- Reward Range -->
+      <div class="sidebar-card">
+        <div class="card-title">Reward Range</div>
+        <div class="reward-row">
+          <span class="reward-label"><span class="reward-dot" style="background:#af24ba;"></span> Critical</span>
+          <span class="reward-amount">up to $50,000</span>
+        </div>
+        <div class="reward-row">
+          <span class="reward-label"><span class="reward-dot" style="background:#ed9108;"></span> High</span>
+          <span class="reward-amount">up to $10,000</span>
+        </div>
+        <div class="reward-row">
+          <span class="reward-label"><span class="reward-dot" style="background:#e6c800;"></span> Medium</span>
+          <span class="reward-amount">up to $5,000</span>
+        </div>
+        <div class="reward-row">
+          <span class="reward-label"><span class="reward-dot" style="background:#0077e1;"></span> Low</span>
+          <span class="reward-amount">up to $1,000</span>
+        </div>
+        <a href="prizes.html" style="display: block; margin-top: 16px; text-align: center; background: #f0ebff; color: #331083; border-radius: 8px; padding: 10px; font-size: 13px; font-weight: 600; transition: background 0.2s;">View Full Prize Structure →</a>
+      </div>
 
+      <!-- Program Status -->
+      <div class="sidebar-card">
+        <div class="card-title">Program Status</div>
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+          <span class="live-dot"></span>
+          <span style="font-size: 16px; font-weight: 700; color: #008f4b;">Live</span>
+        </div>
+        <p style="font-size: 13px; color: #6b6b6b; margin: 0 0 16px;">Program is active now</p>
+        <ul class="req-list">
+          <li>150 reputation points required</li>
+          <li>KYC verification required</li>
+          <li>Proof of Concept (PoC) required</li>
+        </ul>
+        <a href="https://hackenproof.com/programs/kaia-protocol" target="_blank" rel="noopener noreferrer" style="display: block; margin-top: 16px; text-align: center; background: #050505; color: #fff; border-radius: 8px; padding: 12px; font-size: 14px; font-weight: 600;">Submit Report</a>
+      </div>
 
+      <!-- Program Stats -->
+      <div class="sidebar-card">
+        <div class="card-title">Program Stats</div>
+        <div class="stat-row-sidebar">
+          <span style="color: #6b6b6b; font-size: 13px;">Active Researchers</span>
+          <span style="font-weight: 700;">86</span>
+        </div>
+        <div class="stat-row-sidebar">
+          <span style="color: #6b6b6b; font-size: 13px;">Bugs Resolved</span>
+          <span style="font-weight: 700;">142</span>
+        </div>
+        <div class="stat-row-sidebar">
+          <span style="color: #6b6b6b; font-size: 13px;">Total Paid Out</span>
+          <span style="font-weight: 700; color: #008f4b;">$2.4M+</span>
+        </div>
+      </div>
 
+    </aside>
 
+  </div><!-- end main-grid -->
+</main>
 
+<!-- FOOTER -->
+<footer style="background: #050505; color: #fff; padding: 80px 0 0;">
+  <div style="max-width: 1560px; margin: 0 auto; padding: 0 24px;">
+    <div style="display: flex; gap: 48px; flex-wrap: wrap; padding-bottom: 64px; border-bottom: 1px solid rgba(255,255,255,0.12);">
+      <div style="min-width: 220px; flex: 1;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 2 16 2Z" fill="#b291ff"/>
+            <path d="M16 12C16 12 12 16 12 20C12 22.2 13.8 24 16 24C18.2 24 20 22.2 20 20C20 16 16 12 16 12Z" fill="#d1c9ff"/>
+          </svg>
+          <span style="color: #fff; font-weight: 700; font-size: 18px;">Kaia Bug Bounty</span>
+        </div>
+        <p class="typography HP-Body-02-d defaultFamily" style="color: rgba(255,255,255,0.6); line-height: 1.6;">Secure the Kaia blockchain ecosystem. Report vulnerabilities, earn rewards, make blockchain safer for everyone.</p>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">PROGRAM</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="index.html" class="footer-link">Overview</a>
+          <a href="mainnet.html" class="footer-link">Mainnet</a>
+          <a href="testnet.html" class="footer-link">Testnet</a>
+        </div>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">RESOURCES</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="documentation.html" class="footer-link">Documentation</a>
+          <a href="smart-contracts.html" class="footer-link">Smart Contracts</a>
+          <a href="https://github.com/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        </div>
+      </div>
+      <div style="min-width: 160px;">
+        <p class="typography HP-Overline-01-d defaultFamily" style="color: rgba(255,255,255,0.4); margin-bottom: 24px; letter-spacing: 1px;">COMMUNITY</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <a href="https://discord.gg/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Discord</a>
+          <a href="https://twitter.com/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Twitter / X</a>
+          <a href="https://t.me/kaiachain" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a>
+        </div>
+      </div>
+      <div style="min-width: 240px; flex: 1;">
+        <p class="typography HP-Subtitle-03-d defaultFamily" style="color: #fff; margin-bottom: 12px; font-weight: 600;">Stay Updated</p>
+        <p class="typography HP-Body-02-d defaultFamily" style="color: rgba(255,255,255,0.6); margin-bottom: 16px;">Get notified about program updates and new bounty opportunities.</p>
+        <form style="display: flex; gap: 8px; flex-wrap: wrap;" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; height: 44px; padding: 0 16px; font-size: 14px; outline: none;">
+          <button type="submit" style="background: #331083; color: #fff; border: none; border-radius: 8px; height: 44px; padding: 0 20px; cursor: pointer; font-weight: 600; white-space: nowrap;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 24px 0;">
+      <p class="typography HP-Caption-02-d defaultFamily" style="color: rgba(255,255,255,0.4);">© 2026 Kaia Bug Bounty · Powered by HackenProof</p>
+      <div style="display: flex; gap: 24px;">
+        <a href="#" class="footer-link" style="font-size: 12px;">Privacy Policy</a>
+        <a href="#" class="footer-link" style="font-size: 12px;">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
-
-
-
-
-
-<link rel="apple-touch-icon" sizes="180x180" type="image/x-icon" href="https://hackenproof.com/apple-touch-icon.png">
-
-
-<link rel="manifest" href="https://hackenproof.com/site.webmanifest">
-<link rel="mask-icon" href="https://hackenproof.com/safari-pinned-tab.svg" color="#5bbad5">
-<link rel="msapplication-TileColor" content="#da532c">
-
-<meta property="og:site_name" content="HackenProof">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="Kaia Protocol: Program Info | HackenProof">
-<meta name="description" content="Find bugs and vulnerabilities on Kaia Protocol and get paid up to $50,000">
-<meta property="og:description" content="Find bugs and vulnerabilities on Kaia Protocol and get paid up to $50,000">
-
-<link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/_id_.oDQylqln.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/program.BKozrmNB.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/3.CqQbKIB0.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Citations.CfhEwpZJ.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.CTxv0joZ.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/HackerMobile.DrhXXWmj.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Page.CKp-DSZZ.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ProgramsListHeader.BTYbdeSb.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Checkbox.DRsGXlwO.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ProgramFilters.CdZLkEmW.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ProgramListItem.DUY22V5R.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.C15Q_Qfi.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.CdqM5yom.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/GetInTouch.C1T2QJsj.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/contacts.DHwBo3yU.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.wJb0mvAB.css"><style>.grecaptcha-badge { visibility: hidden !important; }</style><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/_id_.ClMhtOg1.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/leaderboard.so5Igmm9.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.CplLfEt2.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Anchors.A8bDO_DK.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ethereum-account-abstraction.DcfUgh08.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/index.BIiNzKBG.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ProgramLandingBlock.Dr3Q2cAv.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/ContactBlock.D9UwBIzg.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/run-bug-bounty.ClO8EhyR.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/crowdsourced-audit.CPsC7wqH.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/partners.DmxU_QW9.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/LandingFooterBlock.CYDiP8Vb.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/dual-defense.qXdwy1C6.css"><link rel="stylesheet" href="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/sui-security-expansion.T9xS-zZy.css"></head><body><div id="__nuxt"><!--[--><div class="_notificationsWrapper_x8fsb_1"><div class="_wrapper_1w5c9_1"><img src="89acac5aee15e7d5f1b3a3fce7480da59211c26f.svg"><span class="typography HP-Body-02-d defaultFamily _text_1w5c9_11"><!--[--><!--]--></span><img class="_crossIcon_1w5c9_26" src="72ed9df75f31f078eb44a631d1cbf5af9d17f84e.svg"></div></div><!--[--><div class="nuxt-loading-indicator" style="position: fixed; top: 0px; right: 0px; left: 0px; pointer-events: none; width: auto; height: 6px; opacity: 0; background: var(--HP-violet-02); transform: scaleX(0); transform-origin: left center 0px; transition: transform 0.1s, height 0.4s, opacity 0.4s; z-index: 999999;"></div><div class="_bodyContainer_11oj8_1"><div class="_wrapper_ts2zt_1"><!--[--><header class="_wrapper_12xha_1 _header_11oj8_12"><div class="_headerPad_12xha_29 _headerPad_11oj8_12"><div class="_leftPart_12xha_50"><a href="https://hackenproof.com/" class=""><img src="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Logotype.D9ur76GB.svg" width="147px" alt="logo"></a><nav class="_leftPartNav_12xha_55"><div class="_wrapper_124yh_1"><div class="_toggleElement_124yh_4"><!--[--><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Business<!--]--><!--]--></span><div class="_rightIcon_1lykk_2"><!--[--><img src="be46b4c2bea054ee12fa85f56896fb925e186e24.svg" alt="arrow down"><!--]--></div></button><!--]--></div></div><div class="_wrapper_124yh_1"><div class="_toggleElement_124yh_4"><!--[--><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Hackers<!--]--><!--]--></span><div class="_rightIcon_1lykk_2"><!--[--><img src="be46b4c2bea054ee12fa85f56896fb925e186e24.svg" alt="arrow down"><!--]--></div></button><!--]--></div></div></nav></div><nav class="_rightPart_12xha_75"><div class="_rightPartNav_12xha_81"><a href="https://hackenproof.com/gur-national-ctf" class=""><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _newPageButton_12xha_7"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--> National CTF <span class="typography HP-Overline-02-d defaultFamily _newTag_12xha_11"><!--[-->NEW<!--]--></span><!--]--><!--]--></span><!----></button></a><a href="https://hackenproof.com/programs" class=""><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><div class="_leftIcon_1lykk_1"><!--[--><img src="41f46c86fa4c4f2a69f2ea60229da9a41bc8d53e.svg" alt="bug"><!--]--></div><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Bounties<!--]--><!--]--></span><!----></button></a><a href="https://hackenproof.com/audit-programs" class=""><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><div class="_leftIcon_1lykk_1"><!--[--><img src="327644ebfed59e95e59e132acc07eeb7e74f903d.svg" alt="audits"><!--]--></div><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Audits<!--]--><!--]--></span><!----></button></a><a href="https://hackenproof.com/blog"><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Blog<!--]--><!--]--></span><!----></button></a><a href="https://hackenproof.com/contacts" class=""><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Contacts<!--]--><!--]--></span><!----></button></a><a href="https://discord.gg/NHX6yt73vh" rel="noopener noreferrer" target="_blank"><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[-->Community<!--]--><!--]--></span><!----></button></a></div><a href="https://dashboard.hackenproof.com/" rel="noopener noreferrer" class="_headerLogIn_12xha_112"><img src="2b4438b8dc9bafbc29d903a8bcea542920856911.svg"></a></nav></div></header><div class="_pageContent_16umg_1"><!--[--><!--[--><!--[--><!--]--><div class="_wrapper_x8xy3_1"><div class="_wrapper_56yef_1"><div class="_titleBlock_56yef_18"><img class="_logo_56yef_55" src="logo.png"><div class="_tags_56yef_74"><!----><span class="typography HP-Overline-02-d defaultFamily _tag_56yef_74"><!--[--><img src="41f46c86fa4c4f2a69f2ea60229da9a41bc8d53e.svg"> Bug bounty <!--]--></span><div class="_tag_1ei2g_1 _static_1ei2g_22"><!----><div class="_triaged_1ei2g_10"><img src="382cb7f943077a191fae529e16fecee115b88c4e.svg"><span class="typography HP-Overline-02-d defaultFamily _label_1ei2g_40"><!--[--><!--[-->Triaged by Hackenproof<!--]--><!--]--></span></div><!----><!----></div></div><h1 class="_hiddenH1_1ncpm_2"><!--[-->Kaia Protocol: Program info<!--]--></h1><h2 class="typography HP-Headline-03-d defaultFamily montserrat _title_56yef_18"><!--[-->Kaia Protocol<!--]--></h2><span class="typography HP-Body-02-d defaultFamily _links_56yef_98"><!--[--> Company: <a href="https://hackenproof.com/companies/kaia" class=""><span class="typography HP-Button-01-d defaultFamily _company_56yef_105"><!--[-->Kaia<!--]--></span></a><!--]--></span></div><div class="_actionButtons_56yef_126 _bounty_56yef_143"><a href="https://dashboard.hackenproof.com/user/programs/kaia-protocol/reports/new" rel="noopener noreferrer" target="_blank" class="_button_56yef_156"><div class="_tooltipWrapper_qu2qj_1"><!--[--><button class="_button_1lykk_18 _big_1lykk_50 _whiteText_1lykk_73 _black_1lykk_119 _fullwidth_1lykk_115"><!----><span class="typography HP-Button-01-d defaultFamily _text_1lykk_14" style="color: var(--HP-white);"><!--[--><!--[-->Submit report<!--]--><!--]--></span><div class="_rightIcon_1lykk_2"><!--[--><img src="75646bde768527caffc363e23566bf7399a6f412.svg" alt="arrow"><!--]--></div></button><!--]--><!----></div></a></div><div class="_status_56yef_174 _bounty_56yef_143"><div class="_requirementsWrapper_56yef_184"><span class="typography HP-Overline-01-d defaultFamily _requirement_56yef_184"><!--[--><img src="bdb5b36b95216bcbe547fe93f300a547b0dd0f06.svg"> 150 reputation points required <!--]--></span><span class="typography HP-Overline-01-d defaultFamily _requirement_56yef_184"><!--[--><img src="bdb5b36b95216bcbe547fe93f300a547b0dd0f06.svg"> KYC required <!--]--></span><span class="typography HP-Overline-01-d defaultFamily _requirement_56yef_184"><!--[--><img src="bdb5b36b95216bcbe547fe93f300a547b0dd0f06.svg"> POC required <!--]--></span><!----></div><div class="_livenessWrapper_56yef_198"><span class="typography HP-Caption-02-d defaultFamily _status_1p60c_29 _liveness_56yef_198" style="color: var(--success);"><!--[--><div class="_dot_1p60c_35 _animated_1p60c_41" style="background-color: var(--success);"></div> Live<!--]--></span><!----><span class="typography HP-Body-02-d defaultFamily _time_56yef_240"><!--[-->Program is <span class="typography HP-Body-01-d defaultFamily"><!--[-->active now<!--]--></span><!--]--></span></div></div></div><div class="_wrapper_1cjrq_1 _tabs_x8xy3_4"><!--[--><span class="typography HP-Button-01-d defaultFamily _tab_1cjrq_11 _active_1cjrq_19"><!--[-->Program info<!--]--></span><span class="typography HP-Button-01-d defaultFamily _tab_1cjrq_11"><!--[-->Hackers (86)<!--]--></span><span class="typography HP-Button-01-d defaultFamily _tab_1cjrq_11"><!--[-->Reports<!--]--></span><!--]--></div><div class="_grid_1jgod_1 _wrapper_1s8v7_1" style=""><!--[--><div class="_content_1s8v7_13"><div class="markdown-body _markdown_zg4j4_1 _description_1s8v7_43"><p>Official golang implementation of the Kaia blockchain.</p>
-</div><div class="_wrapper_11iwx_1 _tabsComponent_1s8v7_26"><!--[--><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5 _activeTab_11iwx_9"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">All <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Scope <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Focus Area <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Program Rules <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Disclosure Guidelines <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Eligibility and Coordinated Disclosure <!----></div><!--]--><!--]--></span><!----></button><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _tab_11iwx_5"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style=""><!--[--><!--[--><div class="_textWrapper_11iwx_12">Documentation <!----></div><!--]--><!--]--></span><!----></button><!--]--></div><div class="_wrapper_1xr9r_1"><span class="typography HP-Subtitle-01-d defaultFamily _title_1xr9r_7">In scope</span><table class="_wrapper_1yvep_1 _desktopTable_1xr9r_11" style="grid-template-columns: minmax(100px, 4fr) minmax(100px, 2fr) minmax(170px, 2fr) minmax(100px, 1fr);"><thead><tr><th class=""><span class="typography HP-Caption-02-d defaultFamily">Target</span><!----></th><th class=""><span class="typography HP-Caption-02-d defaultFamily">Type</span><!----></th><th class=""><span class="typography HP-Caption-02-d defaultFamily">Severity</span><!----></th><th class=""><span class="typography HP-Caption-02-d defaultFamily">Reward</span><!----></th></tr></thead><tbody><tr><td class="_cellWrapper_1yvep_31"><div class="_wrapper_1eo5d_1"><div class="_copy_d4b8r_1"><div class="_copyView_d4b8r_5"><span class="typography HP-Body-01-d defaultFamily _text_d4b8r_15">https://github.com/kaiachain/kaia</span><div class="_tooltipWrapper_qu2qj_1 _tooltip_d4b8r_22"><img class="_icon_d4b8r_28" src="1e6974974d71997ead7dc26e4a60267727a7abbe.svg" alt="copy"><div class="_tooltip_qu2qj_1 _top_qu2qj_21"><div class="_tooltipContent_qu2qj_13"><span class="typography HP-Caption-02-d defaultFamily _content_qu2qj_27 _tooltipContent_d4b8r_25">Copy</span></div></div></div></div><div class="_success_d4b8r_45"><img class="" src="143337cd942c15dc0168af50319982b44f41c8b6.svg" alt="success"><span class="typography HP-Caption-02-d defaultFamily _copied_d4b8r_61"> Copied </span></div></div><div class="markdown-body _markdown_zg4j4_1"></div></div><!----></td><td class="_cellWrapper_1yvep_31"><!----><span class="typography HP-Body-02-d defaultFamily">Protocol</span></td><td class="_cellWrapper_1yvep_31"><span class="typography HP-Body-02-d defaultFamily _status_1ya0c_1" style="color: var(--critical);"><div class="_dot_1ya0c_9" style="background-color: var(--critical);"></div> Critical</span><!----></td><td class="_cellWrapper_1yvep_31"><!----><span class="typography HP-Body-02-d defaultFamily">Bounty</span></td></tr></tbody></table><!----><!----><!----></div><section class="_infoBlock_ncv6w_1"><h2 class="typography HP-Subtitle-01-d defaultFamily _blockTitle_ncv6w_4">Focus Area</h2><div class="markdown-body _markdown_zg4j4_1 _markdown_ncv6w_1"><p>Kairos Testnet (as well as Kaia Mainnet) is part of Kaia's production infrastructure.
-It is used by real users and services and must not be targeted for security testing, stress testing, or exploitation attempts.</p>
-<p>To avoid service disruption, all vulnerability research and testing must be performed on a local private network only.</p>
-<p>For example, set up a local Kaia network using:
-https://github.com/kaiachain/kaiaspray/tree/main/local-deploy</p>
-<p>You can test the system smart contracts on a local fork network:
-https://docs.kaia.io/build/smart-contracts/deployment-and-verification/deploy/foundry/#forking-mainnet-with-cast-and-anvil</p>
-<h2>IN SCOPE VULNERABILITIES: Blockchain Protocol</h2>
-<p>The list is not limited to the following submissions, but it gives an overview of what issues we care about:</p>
-<ul>
-<li>Stealing or loss of funds</li>
-<li>Unauthorized transaction</li>
-<li>Transaction manipulation</li>
-<li>Price manipulation</li>
-<li>Fee payment bypass</li>
-<li>Balance manipulation</li>
-<li>Violation of tokenomics</li>
-<li>Privacy violation</li>
-<li>Cryptographic flaws</li>
-</ul>
-<h2>OUT OF SCOPE VULNERABILITIES: Blockchain Protocol</h2>
-<ul>
-<li>Network-level DoS</li>
-</ul>
-</div></section><section class="_infoBlock_ncv6w_1"><h2 class="typography HP-Subtitle-01-d defaultFamily _blockTitle_ncv6w_4">Program Rules</h2><div class="markdown-body _markdown_zg4j4_1 _markdown_ncv6w_1"><ul>
-<li>Avoid using web application scanners for automatic vulnerability searching which generates massive traffic</li>
-<li>Make every effort not to damage or restrict the availability of products, services, or infrastructure</li>
-<li>Avoid compromising any personal data, interruption, or degradation of any service</li>
-<li>Don’t access or modify other user data, localize all tests to your accounts</li>
-<li>Perform testing only within the scope</li>
-<li>Don’t exploit any DoS/DDoS vulnerabilities, social engineering attacks, or spam</li>
-<li>Don’t spam forms or account creation flows using automated scanners</li>
-<li>In case you find chain vulnerabilities we’ll pay only for vulnerability with the highest severity.</li>
-<li>Don’t break any law and stay in the defined scope</li>
-<li>Any details of found vulnerabilities must not be communicated to anyone who is not a HackenProof Team or an authorized employee of this Company without appropriate permission</li>
-</ul>
-</div></section><section class="_infoBlock_ncv6w_1"><h2 class="typography HP-Subtitle-01-d defaultFamily _blockTitle_ncv6w_4">Disclosure Guidelines</h2><div class="markdown-body _markdown_zg4j4_1 _markdown_ncv6w_1"><ul>
-<li>Do not discuss this program or any vulnerabilities (even resolved ones) outside of the program without express consent from the organization</li>
-<li>No vulnerability disclosure, including partial is allowed for the moment.</li>
-<li>Please do NOT publish/discuss bugs</li>
-</ul>
-</div></section><section class="_infoBlock_ncv6w_1"><h2 class="typography HP-Subtitle-01-d defaultFamily _blockTitle_ncv6w_4">Eligibility and Coordinated Disclosure</h2><div class="markdown-body _markdown_zg4j4_1 _markdown_ncv6w_1"><p>We are happy to thank everyone who submits valid reports which help us improve the security. However, only those that meet the following eligibility requirements may receive a monetary reward:</p>
-<ul>
-<li>You must be the first reporter of a vulnerability.</li>
-<li>The vulnerability must be a qualifying vulnerability</li>
-<li>Any vulnerability found must be reported no later than 24 hours after discovery and exclusively through hackenproof.com</li>
-<li>You must send a clear textual description of the report along with steps to reproduce the issue, include attachments such as screenshots or proof of concept code as necessary.</li>
-<li>You must not be a former or current employee of us or one of its contractor.</li>
-<li>ONLY USE the EMAIL under which you registered your HackenProof account (in case of violation, no bounty can be awarded)</li>
-<li>Provide detailed but to-the point reproduction steps</li>
-<li>AI-generated reports without runable PoC are not accepted under this program.</li>
-</ul>
-</div></section><!--[--><div class="_customBlocksWrapper_1s8v7_40"><section class="_infoBlock_ncv6w_1"><h2 class="typography HP-Subtitle-01-d defaultFamily _blockTitle_ncv6w_4">Documentation</h2><div class="markdown-body _markdown_zg4j4_1 _markdown_ncv6w_1"><p>More details on Kaia design, node operation guides and application development resources: https://docs.kaia.io</p>
-</div></section></div><!--]--></div><div class="_aside_1s8v7_46"><!----><!----><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1 _cardBlockTitle_3dfu2_17"><!--[--><!--[--><img src="19e42ee8f2b7805d2849034f79e5e8cf67239dda.svg"> Rewards <!----><!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_row_1qc0d_1 _range_3dfu2_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Range of bounty<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$200 - $50,000<!--]--><!--]--></span></div><div class="_row_x8m5n_1"><span class="typography HP-Caption-02-d defaultFamily _label_x8m5n_7"><!--[--><!--[-->Severity<!--]--><!--]--></span><span class="typography HP-Caption-02-d defaultFamily _label_x8m5n_7"><!--[--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><span class="typography HP-Body-02-d defaultFamily _status_1ya0c_1" style="color: var(--critical);"><!--[--><div class="_dot_1ya0c_9" style="background-color: var(--critical);"></div> Critical<!--]--></span><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$30,000 - $50,000<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><span class="typography HP-Body-02-d defaultFamily _status_1ya0c_1" style="color: var(--error);"><!--[--><div class="_dot_1ya0c_9" style="background-color: var(--error);"></div> High<!--]--></span><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$5,000 - $10,000<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><span class="typography HP-Body-02-d defaultFamily _status_1ya0c_1" style="color: var(--warning);"><!--[--><div class="_dot_1ya0c_9" style="background-color: var(--warning);"></div> Medium<!--]--></span><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$1,000 - $2,000<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><span class="typography HP-Body-02-d defaultFamily _status_1ya0c_1" style="color: var(--info);"><!--[--><div class="_dot_1ya0c_9" style="background-color: var(--info);"></div> Low<!--]--></span><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$200 - $700<!--]--><!--]--></span></div><!--]--></div></div><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1"><!--[--><!--[--><img src="4bf6614d4e821d1537d7379a4a821182b40cf5f8.svg"> Stats <!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Scope Review<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->36702<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Submissions<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->333<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Total rewards<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->$7,000<!--]--><!--]--></span></div><!--]--></div></div><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1"><!--[--><!--[--><img class="_icon_h0kxc_1" src="849bb4d8ea31f73a52df423396604c4c765819a4.svg"> Types<!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_tagsWrapper_h0kxc_5"><!--[--><span class="typography HP-Overline-02-d defaultFamily _tag_15pro_1 _outlined_15pro_18 _small_15pro_26" style=""><!--[--><!--[-->blockchain<!--]--><!--]--></span><!--]--></div><!--]--></div></div><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1"><!--[--><!--[--><img class="_icon_h0kxc_1" src="6b70a71193e58832bf8ccd421cacdb2f266980de.svg"> Languages<!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_tagsWrapper_h0kxc_5"><!--[--><span class="typography HP-Overline-02-d defaultFamily _tag_15pro_1 _outlined_15pro_18 _small_15pro_26" style=""><!--[--><!--[-->Go<!--]--><!--]--></span><span class="typography HP-Overline-02-d defaultFamily _tag_15pro_1 _outlined_15pro_18 _small_15pro_26" style=""><!--[--><!--[-->Solidity<!--]--><!--]--></span><!--]--></div><!--]--></div></div><!----><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1"><!--[--><!--[--><img class="_icon_h0kxc_1" src="d175dcd8fcf39931521f3b15e6815e9ea777bb34.svg"> Project types<!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_tagsWrapper_h0kxc_5"><!--[--><span class="typography HP-Overline-02-d defaultFamily _tag_15pro_1 _outlined_15pro_18 _small_15pro_26" style=""><!--[--><!--[-->L1/L2<!--]--><!--]--></span><!--]--></div><!--]--></div></div><div class="_wrapper_vx2bo_11" data-v-4dbd2868=""><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1 _cardBlockTitle_afq9y_1"><!--[--><!--[--><div class="_labelRow_afq9y_5" data-v-4dbd2868=""><span class="_title_afq9y_11" data-v-4dbd2868=""><img src="27879f1e4582450015b0972f389880ff27eeaa17.svg" data-v-4dbd2868=""> Hackers (86) </span><span class="typography HP-Caption-02-d defaultFamily _viewAll_afq9y_24" data-v-4dbd2868=""><!--[-->View all<!--]--></span></div><!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><!--[--><div class="_row_1qc0d_1" data-v-4dbd2868=""><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><div class="_hackers_afq9y_16" data-v-4dbd2868=""><div class="" data-v-4dbd2868=""><div class="_wrapper_m5w7q_1" data-v-4dbd2868=""><div class="_avatarWrapper_m5w7q_8"><img class="_avatar_m5w7q_8" src="avatar-2.png"><!----></div><div class="_personDataWrapper_m5w7q_41"><div class="_title_m5w7q_48"><a href="https://hackenproof.com/hackers/H-cli" class="typography HP-Body-02-d defaultFamily _nickname_m5w7q_54"><!--[-->@H-cli<!--]--></a><img class="_checkIcon_m5w7q_61" src="a7cd52f3e3e705c5fe9747252324aae372262bba.svg"><span class="typography HP-Overline-02-d defaultFamily _kyc_m5w7q_66"><!--[-->kyc<!--]--></span><!----></div><!----><span class="typography HP-Caption-02-d defaultFamily _name_m5w7q_92"><!--[--><!--]--></span></div></div></div></div><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->1<!--]--><!--]--></span></div><div class="_row_1qc0d_1" data-v-4dbd2868=""><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><div class="_hackers_afq9y_16" data-v-4dbd2868=""><div class="" data-v-4dbd2868=""><div class="_wrapper_m5w7q_1" data-v-4dbd2868=""><div class="_avatarWrapper_m5w7q_8"><img class="_avatar_m5w7q_8" src="avatar.png"><!----></div><div class="_personDataWrapper_m5w7q_41"><div class="_title_m5w7q_48"><a href="https://hackenproof.com/hackers/Cantina" class="typography HP-Body-02-d defaultFamily _nickname_m5w7q_54"><!--[-->@Cantina<!--]--></a><img class="_checkIcon_m5w7q_61" src="a7cd52f3e3e705c5fe9747252324aae372262bba.svg"><span class="typography HP-Overline-02-d defaultFamily _kyc_m5w7q_66"><!--[-->kyc<!--]--></span><!----></div><!----><span class="typography HP-Caption-02-d defaultFamily _name_m5w7q_92"><!--[--><!--]--></span></div></div></div></div><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->2<!--]--><!--]--></span></div><div class="_row_1qc0d_1" data-v-4dbd2868=""><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><div class="_hackers_afq9y_16" data-v-4dbd2868=""><div class="" data-v-4dbd2868=""><div class="_wrapper_m5w7q_1" data-v-4dbd2868=""><div class="_avatarWrapper_m5w7q_8"><img class="_avatar_m5w7q_8" src="avatar-1.png"><!----></div><div class="_personDataWrapper_m5w7q_41"><div class="_title_m5w7q_48"><a href="https://hackenproof.com/hackers/L" class="typography HP-Body-02-d defaultFamily _nickname_m5w7q_54"><!--[-->@L<!--]--></a><!----><span class="typography HP-Overline-02-d defaultFamily _kyc_m5w7q_66"><!--[-->kyc<!--]--></span><!----></div><!----><span class="typography HP-Caption-02-d defaultFamily _name_m5w7q_92"><!--[--><!--]--></span></div></div></div></div><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->3<!--]--><!--]--></span></div><div class="_row_1qc0d_1" data-v-4dbd2868=""><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><div class="_hackers_afq9y_16" data-v-4dbd2868=""><div class="" data-v-4dbd2868=""><div class="_wrapper_m5w7q_1" data-v-4dbd2868=""><div class="_avatarWrapper_m5w7q_8"><img class="_avatar_m5w7q_8" src="avatar-3.png"><!----></div><div class="_personDataWrapper_m5w7q_41"><div class="_title_m5w7q_48"><a href="https://hackenproof.com/hackers/boqing" class="typography HP-Body-02-d defaultFamily _nickname_m5w7q_54"><!--[-->@boqing<!--]--></a><img class="_checkIcon_m5w7q_61" src="a7cd52f3e3e705c5fe9747252324aae372262bba.svg"><span class="typography HP-Overline-02-d defaultFamily _kyc_m5w7q_66"><!--[-->kyc<!--]--></span><!----></div><!----><span class="typography HP-Caption-02-d defaultFamily _name_m5w7q_92"><!--[--><!--]--></span></div></div></div></div><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->4<!--]--><!--]--></span></div><div class="_row_1qc0d_1" data-v-4dbd2868=""><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[--><div class="_hackers_afq9y_16" data-v-4dbd2868=""><div class="" data-v-4dbd2868=""><div class="_wrapper_m5w7q_1" data-v-4dbd2868=""><div class="_avatarWrapper_m5w7q_8"><img class="_avatar_m5w7q_8" src="avatar-4.png"><!----></div><div class="_personDataWrapper_m5w7q_41"><div class="_title_m5w7q_48"><a href="https://hackenproof.com/hackers/drdee" class="typography HP-Body-02-d defaultFamily _nickname_m5w7q_54"><!--[-->@drdee<!--]--></a><img class="_checkIcon_m5w7q_61" src="a7cd52f3e3e705c5fe9747252324aae372262bba.svg"><span class="typography HP-Overline-02-d defaultFamily _kyc_m5w7q_66"><!--[-->kyc<!--]--></span><!----></div><!----><span class="typography HP-Caption-02-d defaultFamily _name_m5w7q_92"><!--[--><!--]--></span></div></div></div></div><!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->5<!--]--><!--]--></span></div><!--]--><!--]--></div></div><div class="_wrapper_vx2bo_11"><div class="_label_vx2bo_1"><span class="typography HP-Subtitle-03-d defaultFamily _labelWrapper_vx2bo_1 _underline_vx2bo_7"><!--[--><!--[--><div class="_tooltipWrapper_qu2qj_1"><!--[--> SLA (Service Level Agreement) <!--]--><div class="_tooltip_qu2qj_1 _top_qu2qj_21"><div class="_tooltipContent_qu2qj_13"><span class="typography HP-Caption-02-d defaultFamily _content_qu2qj_27"><!--[-->Time within which the program's triage team must respond<!--]--></span></div></div></div><!--]--><!--]--></span></div><div class="_content_vx2bo_20"><!--[--><div class="_row_x8m5n_1"><span class="typography HP-Caption-02-d defaultFamily _label_x8m5n_7"><!--[--><!--[-->Response Type<!--]--><!--]--></span><span class="typography HP-Caption-02-d defaultFamily _label_x8m5n_7"><!--[--><!--[-->Business days<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->First Response<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->3d<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Triage Time<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->3d<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Reward Time<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->3d<!--]--><!--]--></span></div><div class="_row_1qc0d_1"><span class="typography HP-Body-02-d defaultFamily _leftPart_1qc0d_8"><!--[--><!--[-->Resolution Time<!--]--><!--]--></span><span class="typography HP-Body-02-d defaultFamily _rightPart_1qc0d_13"><!--[--><!--[-->14d<!--]--><!--]--></span></div><!--]--></div></div></div><!--]--></div><!----><!----><!----></div><!--]--><!--]--></div><!--]--></div><footer class="_wrapper_19h0h_1"><div class="_footerContent_19h0h_12"><div class="_navWrapper_19h0h_47"><div class="_logoWrapper_19h0h_57"><a href="https://hackenproof.com/" class=""><img src="urn:scrapbook:download:error:https://hackenproof.com/_nuxt/Logotype-colored.BGXRMYFW.svg"></a></div><nav class="_navigation_19h0h_80"><!--[--><div class="_navBlock_19h0h_96"><span class="typography HP-Subtitle-02-d defaultFamily _title_19h0h_124"><!--[-->Hackers<!--]--></span><div class="_list_19h0h_134"><!--[--><a href="https://dashboard.hackenproof.com/register" rel="noopener noreferrer" target="_blank" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Start hacking<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/leaderboard" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Leaderboard<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/blockchain-auditors" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Auditors team<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://discord.gg/NHX6yt73vh" rel="noopener noreferrer" target="_blank" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Join community<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/companies" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Company Radar<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><!--]--></div></div><div class="_navBlock_19h0h_96"><span class="typography HP-Subtitle-02-d defaultFamily _title_19h0h_124"><!--[-->Business<!--]--></span><div class="_list_19h0h_134"><!--[--><a href="https://hackenproof.com/run-bug-bounty" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Run bug bounty<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/crowdsourced-audit" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Get crowdsourced audit<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/partners" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Partners<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://dashboard.hackenproof.com/public-bug-bounty-list" rel="noopener noreferrer" target="_blank" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->External bounties<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><!--]--></div></div><div class="_navBlock_19h0h_96"><span class="typography HP-Subtitle-02-d defaultFamily _title_19h0h_124"><!--[--><!--]--></span><div class="_list_19h0h_134"><!--[--><a href="https://hackenproof.com/blog" rel="noopener noreferrer" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Blog<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://hackenproof.com/contacts" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Contacts<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://docs.hackenproof.com/" rel="noopener noreferrer" target="_blank" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Docs<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><a href="https://docs.hackenproof.com/good-to-know/branding" rel="noopener noreferrer" target="_blank" class="_link_i2igt_1"><span class="typography HP-Body-02-d defaultFamily" style="color: var(--HP-white);"><!--[--><!--[-->Brandbook<!--]--><!--]--></span><div class="_underline_i2igt_11" style="border-color: var(--HP-white);"></div></a><!--]--></div></div><!--]--></nav><div class="_newsletter_19h0h_142"><span class="typography HP-Subtitle-02-d defaultFamily _title_19h0h_124"><!--[-->Subscribe to our newsletter<!--]--></span><div class="_wrapper_xcxzc_1 _white_xcxzc_59"><div class="_inputWrapper_xcxzc_26"><span class="typography HP-Caption-02-d defaultFamily _placeholder_xcxzc_30"><!--[-->Your email address<!--]--></span><input value="" placeholder=""></div><div class="_rightButton_xcxzc_12"><!--[--><button class="_button_1lykk_18 _small_1lykk_39 _regular_1lykk_57 _whiteText_1lykk_73 _button_19h0h_171"><!----><span class="typography HP-Button-02-d defaultFamily _text_1lykk_14" style="color: white;"><!--[--><!--[-->Subscribe<!--]--><!--]--></span><div class="_rightIcon_1lykk_2"><!--[--><img src="75646bde768527caffc363e23566bf7399a6f412.svg" alt="arrow"><!--]--></div></button><!--]--></div><span class="typography HP-Caption-02-d defaultFamily _errorMessage_xcxzc_87"><!--[--><!--]--></span></div></div></div><div class="_socialsWrapper_19h0h_174"><div class="_outerLinks_19h0h_197"><span class="typography HP-Body-03-d defaultFamily _company_19h0h_207"><!--[-->2026&nbsp;Ⓒ&nbsp;HackenProof, Inc. All rights reserved.<!--]--></span><div class="_links_19h0h_210"><a href="https://discord.gg/NHX6yt73vh" rel="noopener noreferrer" target="_blank"><span class="typography HP-Button-02-d defaultFamily"><!--[-->Discord<!--]--></span></a><a href="https://x.com/HackenProof" rel="noopener noreferrer" target="_blank"><span class="typography HP-Button-02-d defaultFamily"><!--[-->Twitter<!--]--></span></a><a href="https://www.linkedin.com/company/hackenproof/" rel="noopener noreferrer" target="_blank"><span class="typography HP-Button-02-d defaultFamily"><!--[-->Linkedin<!--]--></span></a><a href="https://www.youtube.com/@hackenproof" rel="noopener noreferrer" target="_blank"><span class="typography HP-Button-02-d defaultFamily"><!--[-->Youtube<!--]--></span></a></div></div><div class="_policies_19h0h_225"><span class="typography HP-Button-02-d defaultFamily"><!--[--><a href="https://hproof-static.s3.us-east-1.amazonaws.com/main/shared/HackenProof%20Referral%20Program.pdf" rel="noopener noreferrer" target="_blank">Referral Program</a><!--]--></span><span class="typography HP-Button-02-d defaultFamily"><!--[--><a href="https://hackenproof.com/HackenProof_Privacy_Notice.pdf" target="_blank" rel="noopener">Privacy policy</a><!--]--></span><span class="typography HP-Button-02-d defaultFamily"><!--[--><a href="https://hackenproof.com/HackenProof_Terms_and_Conditions.pdf" target="_blank" rel="noopener">Terms</a><!--]--></span><span class="typography HP-Button-02-d defaultFamily"><!--[-->Cookies settings<!--]--></span></div></div></div></footer></div><!--]--><!--]--></div><div id="teleports"></div>
-
-<div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;"><div class="grecaptcha-logo"></div><div class="grecaptcha-error"></div></div></div></body></html>
+</body>
+</html>
